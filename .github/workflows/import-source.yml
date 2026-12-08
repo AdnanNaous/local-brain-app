@@ -1,0 +1,31 @@
+name: Import initial source
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import-source.yml']
+
+permissions:
+  contents: read
+
+jobs:
+  import:
+    if: github.repository == 'AdnanNaous/local-brain-app' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Verify and install source
+        shell: bash
+        run: |
+          set -euo pipefail
+          echo '6de2a400acbd60b666b0110014b1510218bf898fa0627a2852a47e41480d9f99  Local-Brain-Source.zip' | sha256sum --check
+          unzip -q -o Local-Brain-Source.zip -x '.github/*'
+          git rm Local-Brain-Source.zip
+          git add --all
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Import Local Brain web and native source'
+          git push origin HEAD:main
