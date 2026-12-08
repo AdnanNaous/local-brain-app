@@ -145,8 +145,8 @@ jobs:
           npx --yes --package @tauri-apps/cli@2.13.0 tauri ios init --ci
           npx --yes --package @tauri-apps/cli@2.13.0 tauri icon src-tauri/icons/icon.png
           npx --yes --package @tauri-apps/cli@2.13.0 tauri ios build --debug --target aarch64-sim --ci
-          simulator_app="$(find src-tauri/gen/ios -type d -name '*.app' -print -quit)"
-          test -n "$simulator_app"
+          simulator_app="src-tauri/gen/apple/build/arm64-sim/Local Brain.app"
+          test -d "$simulator_app"
           ditto -c -k --keepParent "$simulator_app" Local-Brain-iOS-Simulator.zip
       - uses: actions/upload-artifact@v5
         with:
