@@ -6,10 +6,15 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
   --safe-bottom: env(safe-area-inset-bottom, 0px);
   --safe-left: env(safe-area-inset-left, 0px);
   --rail: 64px;
+  --rail-edge: calc(var(--rail) + var(--safe-left));
+  --canvas-left: var(--rail-edge);
+  --canvas-width: calc(100% - var(--canvas-left) - var(--safe-right));
   height: 100vh;
   height: 100dvh;
   overflow: hidden;
 }
+/* Safe-area and rail measurements stay in sync when folding or rotating. */
+.app.clean-view, .app.library-view { --canvas-left: var(--safe-left); }
 .app .viewport {
   padding: 0 var(--safe-right) var(--safe-bottom) 0;
   background: var(--paper);
@@ -20,7 +25,7 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
 .app .sheet { border-radius: 0; }
 .app .blank-hint, .app .extend-board { display: none; }
 .app .side-navigation {
-  width: calc(var(--rail) + var(--safe-left));
+  width: var(--rail-edge);
   padding: max(4px, var(--safe-top)) 3px max(4px, var(--safe-bottom)) calc(3px + var(--safe-left));
   --rail-surface: #fafafa;
   --rail-highlight: #fff;
@@ -103,10 +108,46 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
   .app .side-navigation button:hover:not(:disabled):not(:active) > svg { transform: translateY(-2px) scale(1.11); }
 }
 .app:not(.clean-view):not(.library-view) .workspace {
-  margin-left: calc(var(--rail) + var(--safe-left)) !important;
+  margin-left: var(--rail-edge) !important;
 }
 .app:not(.clean-view):not(.library-view) .popover:not(.popover-quick) {
-  left: calc(var(--rail) + var(--safe-left)) !important;
+  left: var(--rail-edge) !important;
+  max-width: var(--canvas-width) !important;
+}
+.app .popover.popover-quick,
+.app .popover.popover-quick:not(.popover-menu) {
+  left: var(--canvas-left) !important;
+  bottom: calc(12px + var(--safe-bottom)) !important;
+  max-height: calc(100dvh - 24px - var(--safe-top) - var(--safe-bottom)) !important;
+  width: min(360px, var(--canvas-width)) !important;
+  max-width: var(--canvas-width) !important;
+}
+.app .editor-backdrop {
+  inset: var(--safe-top) var(--safe-right) var(--safe-bottom) var(--canvas-left);
+}
+.app .editor-backdrop > .block-editor,
+.app .editor-backdrop > .block-editor.editor-text {
+  max-width: 100%;
+  height: 100% !important;
+  max-height: 100% !important;
+}
+.app .editor-backdrop > .editor-expanded { width: 100%; }
+.app .floating-tool { left: var(--canvas-left); max-width: var(--canvas-width); }
+.app .canvas-control {
+  --control-start: max(8px, var(--canvas-left));
+  --control-end: max(8px, var(--safe-right));
+  --control-top: max(8px, var(--safe-top));
+  --control-bottom: max(8px, var(--safe-bottom));
+  --control-width: min(var(--saved-width), calc(100vw - var(--control-start) - var(--control-end)));
+  --control-height: min(var(--saved-height), calc(100dvh - var(--control-top) - var(--control-bottom)));
+  left: clamp(var(--control-start), var(--saved-left), calc(100vw - var(--control-end) - var(--control-width)));
+  top: clamp(var(--control-top), var(--saved-top), calc(100dvh - var(--control-bottom) - var(--control-height)));
+  width: var(--control-width);
+  height: var(--control-height);
+}
+@media print {
+  .app .editor-backdrop > .block-editor,
+  .app .editor-backdrop > .block-editor.editor-text { height: auto !important; max-height: none !important; }
 }
 .app.clean-view .workspace, .app.library-view .workspace { margin-left: 0 !important; }
 .app .popover:not(.popover-quick) > .popover-title {
@@ -171,7 +212,12 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
 }
 @media (max-width: 560px) {
   .app { --rail: 52px; }
-  .app:not(.clean-view):not(.library-view) .popover:not(.popover-quick) { width: calc(100% - var(--rail) - var(--safe-left)) !important; max-width: calc(100% - var(--rail) - var(--safe-left)) !important; }
+  .app:not(.clean-view):not(.library-view) .popover:not(.popover-quick) { width: var(--canvas-width) !important; }
+  .app .editor-backdrop > .block-editor,
+  .app.panel-open .editor-backdrop > .block-editor { width: 100% !important; max-width: 100% !important; }
+  .app .floating-tool { width: var(--canvas-width); }
+  .app :is(.quick-panel, .canvas-tool-panel) .zoom-controls { flex-wrap: wrap; }
+  .app :is(.quick-panel, .canvas-tool-panel) .zoom-controls button { flex: 1 0 auto; }
   .home-bar { min-height: calc(53px + var(--safe-top)); padding-inline: max(15px, var(--safe-left)) max(12px, var(--safe-right)); }
   .app .brain-library.canvas-home { padding-inline: max(16px, var(--safe-left)) max(16px, var(--safe-right)); }
   .app .canvas-home-heading { padding: 36px 0 26px; }
@@ -191,10 +237,17 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
 }
 .workspace-loading { margin: 16px; color: var(--muted); }
 
+/* Keep Done visible when the on-screen keyboard or landscape cuts the height. */
+@media screen and (max-height: 480px) {
+  .app .editor-backdrop > .block-editor.editor-text { overflow: clip; }
+  .app .editor-text .editor-header, .app .editor-text .editor-size-tools { flex-shrink: 0; }
+  .app .editor-text .note-composer { overflow-y: auto; overscroll-behavior-y: contain; }
+}
+
 /* Leave an exposed canvas edge as a drop target while pulling a tool on phones. */
 @media (max-width: 560px) {
   .app:not(.clean-view):not(.library-view) .popover.popover-menu {
-    width: calc(100% - var(--rail) - var(--safe-left) - max(24px, var(--safe-right))) !important;
+    width: calc(var(--canvas-width) - 24px) !important;
   }
 }
 
