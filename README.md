@@ -8,7 +8,7 @@ The same workspace UI is bundled with Rust and Tauri 2 for Windows, macOS, Andro
 
 On Android and iPhone, add the website to the Home Screen for an app window without browser tabs or the address bar. The canvas background extends to the screen edges. The system status and gesture areas remain managed by the OS.
 
-The **Native builds** workflow checks the web build and creates Windows and macOS installers, a debug APK for Android, and an iOS simulator app from the same source. A matching version tag publishes all successful builds together in GitHub Releases. The live website is published through its hosting project. Windows and macOS builds use unsigned or ad-hoc signing. An installable iPhone release requires Apple signing and a provisioning profile.
+The **Native builds** workflow checks the web build and creates Windows and macOS installers, a debug APK for Android, and an iOS simulator app from the same source. After a successful main-branch build, a new app version is published as one GitHub pre-release with all platform downloads. The live website is published through its hosting project. Windows and macOS builds use unsigned or ad-hoc signing. An installable iPhone release requires Apple signing and a provisioning profile.
 
 For a local build, install Node 24, pnpm, Rust and the [platform prerequisites](https://v2.tauri.app/start/prerequisites/), then run `pnpm install --frozen-lockfile`.
 
