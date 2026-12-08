@@ -3,12 +3,45 @@ name: Native builds
 on:
   workflow_dispatch:
   push:
+    branches: [main]
     tags: ['v*']
+    paths:
+      - 'app/**'
+      - 'public/**'
+      - 'native-ui/**'
+      - 'src-tauri/**'
+      - 'scripts/**'
+      - 'vite*.config.ts'
+      - 'pnpm-lock.yaml'
+      - 'package.json'
+      - '.github/workflows/native-builds.yml'
+
 
 permissions:
   contents: read
 
 jobs:
+  web:
+    name: Web release check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: pnpm/action-setup@v4
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm exec tsc --noEmit --incremental false
+      - run: pnpm run build
+      - name: Package the shared web version
+        run: tar -czf Local-Brain-Web.tar.gz -C dist .
+      - uses: actions/upload-artifact@v5
+        with:
+          name: Local-Brain-Web
+          path: Local-Brain-Web.tar.gz
+          if-no-files-found: error
+
   desktop:
     name: ${{ matrix.artifact }}
     runs-on: ${{ matrix.runner }}
@@ -30,6 +63,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
+          package-manager-cache: false
       - uses: pnpm/action-setup@v4
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
@@ -56,6 +90,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
+          package-manager-cache: false
       - uses: pnpm/action-setup@v4
       - uses: actions/setup-java@v5
         with:
@@ -93,6 +128,7 @@ jobs:
       - uses: actions/setup-node@v5
         with:
           node-version: 24
+          package-manager-cache: false
       - uses: pnpm/action-setup@v4
       - uses: dtolnay/rust-toolchain@stable
         with:
@@ -115,3 +151,37 @@ jobs:
           name: iOS-simulator
           path: Local-Brain-iOS-Simulator.zip
           if-no-files-found: error
+
+  release:
+    name: Publish versioned downloads
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [web, desktop, android, ios]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v5
+      - name: Verify release version
+        run: |
+          version="$(jq -r .version src-tauri/tauri.conf.json)"
+          test "v$version" = "$GITHUB_REF_NAME"
+      - uses: actions/download-artifact@v5
+        with:
+          path: packages
+      - name: Publish one release for all platforms
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mv packages/Windows-x64/*.exe Local-Brain-Windows-x64.exe
+          mv packages/macOS-Apple-Silicon/*.dmg Local-Brain-macOS-Apple-Silicon.dmg
+          mv packages/macOS-Intel/*.dmg Local-Brain-macOS-Intel.dmg
+          apk="$(find packages/Android-test-APK -type f -name '*.apk' -print -quit)"
+          mv "$apk" Local-Brain-Android-test.apk
+          mv packages/iOS-simulator/*.zip Local-Brain-iOS-Simulator.zip
+          mv packages/Local-Brain-Web/*.tar.gz Local-Brain-Web.tar.gz
+          gh release create "$GITHUB_REF_NAME" --verify-tag --prerelease \
+            --title "Local Brain $GITHUB_REF_NAME" \
+            --notes "Website: https://localbrain.adnannaous.chatgpt.site. Android APK is a test build. The iOS download is for Xcode Simulator." \
+            Local-Brain-Windows-x64.exe Local-Brain-macOS-Apple-Silicon.dmg Local-Brain-macOS-Intel.dmg \
+            Local-Brain-Android-test.apk Local-Brain-iOS-Simulator.zip Local-Brain-Web.tar.gz

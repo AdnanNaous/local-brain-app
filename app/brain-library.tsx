@@ -4,7 +4,31 @@ import {Trash2,BookOpen,PenLine,Search,Star,ArrowUpRight,Clock,LayoutTemplate,Wr
 import type {Board} from './model';
 export const hasNotes=(b:Board)=>b.items.some(i=>i.surface==='notes')||b.category==='note'||b.category==='journal';
 export const hasCanvas=(b:Board)=>b.items.some(i=>i.surface!=='notes')||!['note','journal'].includes(b.category||'workspace');
-export function searchBoards(boards:Board[],query:string,category='all',tag=''){const q=query.trim().toLocaleLowerCase();return boards.filter(b=>!b.deleted&&(category==='all'||category==='favorites'&&b.favorite||category==='canvas'&&hasCanvas(b)||category==='notes'&&hasNotes(b)||b.category===category)&&(!tag||b.tags?.includes(tag)||b.category===tag)&&(!q||[b.title,...(b.tags||[]),...b.items.flatMap(i=>[i.title||'',i.text,i.url||'',i.sheet||''])].join(' ').toLocaleLowerCase().includes(q))).sort((a,b)=>Number(!!b.favorite)-Number(!!a.favorite)||b.updatedAt-a.updatedAt);}
+const indexedContent = new WeakMap<Board, string>();
+
+function matchesQuery(board: Board, query: string) {
+  let content = indexedContent.get(board);
+  if (content === undefined) {
+    content = [
+      board.title, ...(board.tags ?? []),
+      ...board.items.flatMap(item => [item.title || '', item.text, item.url || '', item.sheet || '']),
+    ].join(' ').toLocaleLowerCase();
+    indexedContent.set(board, content);
+  }
+  return content.includes(query);
+}
+
+export function searchBoards(boards: Board[], query: string, category = 'all', tag = '') {
+  const normalized = query.trim().toLocaleLowerCase();
+  return boards.filter(board => {
+    if (board.deleted) return false;
+    const inCategory = category === 'all' || (category === 'favorites' && board.favorite) ||
+      (category === 'canvas' && hasCanvas(board)) || (category === 'notes' && hasNotes(board)) ||
+      board.category === category;
+    return inCategory && (!tag || board.tags?.includes(tag) || board.category === tag) &&
+      (!normalized || matchesQuery(board, normalized));
+  }).sort((a, b) => Number(!!b.favorite) - Number(!!a.favorite) || b.updatedAt - a.updatedAt);
+}
 type Props={boards:Board[];onOpen:(id:string,view:'canvas'|'pages')=>void;onFavorite:(b:Board)=>void;onCreate:()=>void;onNewNote:()=>void;onImport:()=>void;onBackup:()=>void;onUtilities:()=>void;onTemplates:()=>void;onJournal:()=>void;onDelete:(id:string)=>void;tagColors?:Record<string,string>;category:string;onCategory:(s:string)=>void};
 export default function BrainLibrary(p:Props){
  const [q,setQ]=useState(''),[tag,setTag]=useState(''),[shown,setShown]=useState(80);useEffect(()=>setShown(80),[q,tag,p.category]);
@@ -17,7 +41,7 @@ function HomeInk() {
   return <svg className="home-ink" viewBox="0 0 252 162" fill="none" aria-hidden="true">
     <defs><pattern id="home-ink-dots" width="10" height="10" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="currentColor" /></pattern></defs>
     <rect width="252" height="162" fill="url(#home-ink-dots)" />
-    <path d="M99 56c28 0 17 36 44 36m-46 13c26 0 22-13 46-13" stroke="var(--muted)" />
+    <path className="home-ink-connector" pathLength="1" d="M99 56c28 0 17 36 44 36m-46 13c26 0 22-13 46-13" stroke="var(--muted)" />
     <g fill="var(--paper)" stroke="var(--muted)"><rect x="32" y="31" width="67" height="49" rx="3" /><rect x="48" y="88" width="49" height="35" rx="3" /><rect x="143" y="64" width="77" height="56" rx="3" /></g>
     <path d="M44 46h30m-30 9h39m-39 9h23m15 38H61m23 8H61m96-18 12-11 14 14 12-8 12 12" stroke="var(--muted)" strokeLinecap="round" />
   </svg>;
