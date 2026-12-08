@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1791687386541,
+      "tag": "0000_curvy_darwin",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1791858600000,
+      "tag": "0001_storage_quotas",
+      "breakpoints": true
+    }
+  ]
+}

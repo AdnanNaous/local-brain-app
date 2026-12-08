@@ -1,0 +1,7 @@
+// PDF.js uses recent platform APIs; keep older mobile browsers compatible.
+if(!Promise.withResolvers)Promise.withResolvers=function(){let resolve,reject;const promise=new Promise((a,b)=>{resolve=a;reject=b;});return {promise,resolve,reject};};
+if(!URL.parse)URL.parse=function(value,base){try{return new URL(value,base);}catch{return null;}};
+if(!Uint8Array.prototype.toHex)Object.defineProperty(Uint8Array.prototype,'toHex',{value:function(){let out='';for(const byte of this)out+=byte.toString(16).padStart(2,'0');return out;},configurable:true,writable:true});
+if(!Uint8Array.fromHex)Uint8Array.fromHex=function(value){if(typeof value!=='string'||value.length%2||!/^[\da-f]*$/i.test(value))throw new SyntaxError('Invalid hexadecimal data');const out=new Uint8Array(value.length/2);for(let n=0;n<out.length;n++)out[n]=parseInt(value.slice(n*2,n*2+2),16);return out;};
+if(!Uint8Array.prototype.toBase64)Object.defineProperty(Uint8Array.prototype,'toBase64',{value:function(options={}){let out='',chunk=32768;for(let n=0;n<this.length;n+=chunk)out+=String.fromCharCode(...this.subarray(n,n+chunk));out=btoa(out);if(options.alphabet==='base64url')out=out.replace(/\+/g,'-').replace(/\//g,'_');return options.omitPadding?out.replace(/=+$/,''):out;},configurable:true,writable:true});
+if(!Uint8Array.fromBase64)Uint8Array.fromBase64=function(value,options={}){if(options.alphabet==='base64url')value=value.replace(/-/g,'+').replace(/_/g,'/');const decoded=atob(value);return Uint8Array.from(decoded,c=>c.charCodeAt(0));};

@@ -1,0 +1,1 @@
+export function equationSize(width:number,height:number,available:number,size=36,large=false){const factor=size/26*(large?2:1.45),w=Math.min(Math.max(1,available),Math.max(size*(large?4:2.8),width*factor)),h=w*height/Math.max(1,width);if(large&&h>240)return {width:w*240/h,height:240};return {width:w,height:h};}

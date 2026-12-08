@@ -1,0 +1,9 @@
+import './globals.css';
+import './canvas.css';
+import './refinements.css';
+import './workspace-flow.css';
+import './interaction-flow.css';
+import './writing-home.css';
+import './one-canvas.css';
+import './freedom.css';
+import './edge-to-edge.css';

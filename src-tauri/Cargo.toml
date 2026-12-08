@@ -1,0 +1,16 @@
+[package]
+name = "local-brain"
+version = "0.2.0"
+description = "A local-first workspace for notes, canvases, and documents"
+authors = ["Adnan Naous"]
+edition = "2021"
+
+[lib]
+name = "local_brain_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }

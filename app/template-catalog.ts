@@ -1,0 +1,28 @@
+export const recipes=[
+ ['daily-diary','Daily diary','journal','What happened today?|A moment worth keeping|What I learned|Tomorrow’s intention'],
+ ['gratitude','Gratitude journal','journal','Three things I appreciate|Someone to thank|A small achievement|How I will carry this forward'],
+ ['mood','Mood and energy','journal','Mood and energy today|Sleep and movement|What helped or drained me|One adjustment for tomorrow'],
+ ['reading','Reading notes','study','Book and chapter|Key arguments|Quotes with page numbers|My response and questions'],
+ ['cornell','Cornell study','study','Topic and learning goal|Notes and examples|Recall questions|Summary from memory'],
+ ['exam','Exam revision','study','Exam scope and date|Topics to master|Practice problems|Mistakes to revisit'],
+ ['vocabulary','Vocabulary practice','study','New words and meanings|Example sentences|Spaced recall dates|Words to review'],
+ ['research','Research paper','study','Research question|Method and evidence|Results and limitations|Connections and citations'],
+ ['meeting','Meeting notes','workspace','Purpose and participants|Discussion and decisions|Actions with owners|Next meeting'],
+ ['brief','Project brief','workspace','Problem and audience|Scope and success criteria|Constraints and risks|Delivery plan'],
+ ['backlog','Product backlog','workspace','User needs|Candidate tasks|Priority and effort|Acceptance criteria'],
+ ['sprint','Sprint plan','workspace','Sprint goal|Committed work|Blockers and dependencies|Review and retrospective'],
+ ['habits','Habit tracker','journal','Habits and triggers|Daily check-in|Obstacles and support|Weekly progress'],
+ ['weekly','Weekly review','journal','What moved forward|What stayed unfinished|Lessons and patterns|Next week’s priorities'],
+ ['monthly','Monthly review','journal','Highlights of the month|Goals and progress|What to stop or improve|Next month’s focus'],
+ ['budget','Budget planner','workspace','Income and starting balance|Fixed costs|Flexible spending|Savings and review'],
+ ['decision','Decision log','idea','Decision to make|Options and trade-offs|Evidence and assumptions|Decision and review date'],
+ ['lesson','Lesson plan','study','Learning objectives|Examples and activities|Practice and assessment|Resources and follow-up'],
+ ['travel','Travel itinerary','workspace','Dates and destinations|Transport and bookings|Daily itinerary|Budget and essentials'],
+ ['recipe','Recipe notebook','note','Ingredients and quantities|Preparation steps|Timing and substitutions|Tasting notes'],
+ ['code-review','Code review','workspace','Change and expected behavior|Correctness and edge cases|Performance and security|Findings and follow-up'],
+ ['debug','Debugging log','workspace','Symptoms and reproduction|Hypotheses and evidence|Experiments and results|Fix and regression check'],
+ ['roadmap','Learning roadmap','study','Goal and current level|Topics and prerequisites|Projects and practice|Milestones and review'],
+ ['creative','Creative brief','idea','Audience and intention|References and constraints|Concepts and experiments|Selected direction and next steps'],
+] as const;
+export const templateLayouts=[['canvas','Canvas'],['page','Note page'],['checklist','Checklist'],['table','Table'],['workflow','Workflow'],['timeline','Timeline']] as const;
+export const generatedTemplates=recipes.flatMap(([id,name,category,sections])=>templateLayouts.map(([layout,label])=>({id:`${id}--${layout}`,name:`${name} · ${label}`,description:sections.split('|').slice(0,2).join(' · '),category,layout})));

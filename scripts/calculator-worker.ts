@@ -1,0 +1,2 @@
+import {scientificCalculate,functionStudy} from '../app/calculator-engine';
+self.onmessage=({data})=>{try{const result=data.mode==='plot'?functionStudy(data.expression,data.min,data.max,data.degrees):scientificCalculate(data.expression,data.degrees,data.ans);self.postMessage({id:data.id,result});}catch(e){self.postMessage({id:data.id,error:e instanceof Error?e.message:'Check the expression.'});}};

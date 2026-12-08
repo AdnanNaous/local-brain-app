@@ -1,0 +1,4 @@
+'use client';
+import {useEffect,useState} from 'react';
+import {imageBlob} from './image-store';
+export default function BoardImage({id,owner,label}:{id:string;owner?:string;label:string}){const [url,setUrl]=useState(''),[error,setError]=useState(''),[retry,setRetry]=useState(0);useEffect(()=>{let active=true,src='';setError('');imageBlob(id,owner).then(blob=>{src=URL.createObjectURL(blob);if(active)setUrl(src);else URL.revokeObjectURL(src);}).catch(e=>{if(active)setError(e.message);});return()=>{active=false;if(src)URL.revokeObjectURL(src);};},[id,owner,retry]);return url?<img src={url} alt={label||'Board image'} draggable={false}/>:<div className="image-placeholder">{error||'Loading image…'}{error&&<button onPointerDown={e=>e.stopPropagation()} onClick={()=>setRetry(n=>n+1)}>Retry</button>}</div>;}

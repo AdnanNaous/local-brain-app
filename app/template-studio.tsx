@@ -1,0 +1,9 @@
+'use client';
+import {usefulTemplates} from './useful-templates';
+import {useState} from 'react';
+import {formatPresets} from './board-formats';
+import {workspaceTemplates} from './workspace-templates';
+export default function TemplateStudio({onTemplate,onFormat}:{onTemplate:(id:string)=>void;onFormat:(id:typeof formatPresets[number]['id'])=>void}){
+ const [q,setQ]=useState(''),[mode,setMode]=useState('Start');
+ return <div className="template-studio"><div className="menu-section-tabs">{['Start','Formats','More templates'].map(t=><button key={t} aria-pressed={mode===t} onClick={()=>setMode(t)}>{t}</button>)}</div>{mode==='Start'?<><p>Choose a workspace with the tools and structure ready to use.</p><div className="template-tile-grid">{usefulTemplates.map(t=><button key={t.id} onClick={()=>onTemplate(t.id)}><strong>{t.name}</strong><small>{t.description}</small></button>)}</div></>:mode==='Formats'?<><p>Start a new workspace with a page or drawing format. Your current board is kept.</p><div className="format-tile-grid">{formatPresets.filter(f=>f.id!=='custom').map(f=><button key={f.id} onClick={()=>onFormat(f.id)}><div className="format-preview"><span className="format-mini" style={{aspectRatio:f.w/f.h}}>{f.id==='sheet'?'▦':f.id==='word'?'¶':f.id==='slides'?'▶':f.id==='canvas'?'∞':'✎'}</span></div><strong>{f.name}</strong><small>{f.id==='canvas'?'Starts at 1600 × 900 · grows as needed':f.w+' × '+f.h}</small></button>)}</div></>:<><input aria-label="Search templates" type="search" placeholder="Search study, journal, planning…" value={q} onChange={e=>setQ(e.target.value)}/><div className="template-tile-grid">{workspaceTemplates.filter(t=>(t.name+' '+t.description).toLowerCase().includes(q.toLowerCase())).map(t=><button key={t.id} onClick={()=>onTemplate(t.id)}><strong>{t.name}</strong><small>{t.description}</small></button>)}</div></>}</div>;
+}

@@ -1,0 +1,14 @@
+[
+  {
+    "language": "eng",
+    "source": "https://github.com/tesseract-ocr/tessdata_fast",
+    "commit": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "sha256": "22d975baf864a9d30757dccd47020e08c433ba4b2324d1edbfc645df996a15be"
+  },
+  {
+    "language": "ara",
+    "source": "https://github.com/tesseract-ocr/tessdata_fast",
+    "commit": "87416418657359cb625c412a48b6e1d6d41c29bd",
+    "sha256": "2a9d48a9ce1aad845139dcf6d4b86ba44d0d024cc2658bb8f485a09148c173b7"
+  }
+]

@@ -1,0 +1,2399 @@
+{
+  "source": "https://github.com/google/fonts",
+  "families": [
+    {
+      "id": "inter",
+      "name": "Inter",
+      "family": "Inter",
+      "files": [
+        {
+          "file": "inter/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZFhiI2B.woff2",
+          "bytes": 35000,
+          "sha256": "6744a7f509ebc6ab220a6cd4ea77e898adf014f03d88dcda5d45d8a9feefb4e9"
+        },
+        {
+          "file": "inter/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/inter/v20/UcCO3FwrK3iLTeHuS_nVMrMxCp50SjIw2boKoduKmMEVuLyfAZ9hiA.woff2",
+          "bytes": 23664,
+          "sha256": "8909904ab6c872eb994093482a88a28eca2cd95912d7b6fecd72103b0dc07edc"
+        }
+      ],
+      "license": {
+        "file": "inter/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt",
+        "bytes": 4377,
+        "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57"
+      },
+      "css": "/* Inter: latin-ext */\n@font-face {\n  font-family: 'Inter';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/inter/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Inter: latin */\n@font-face {\n  font-family: 'Inter';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/inter/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "roboto",
+      "name": "Roboto",
+      "family": "Roboto",
+      "files": [
+        {
+          "file": "roboto/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmaiArmlw.woff2",
+          "bytes": 15040,
+          "sha256": "5725eacca97303d8bce26f76cfcaee4393295bbf93c1eb6c3e5e4f260b2da189"
+        },
+        {
+          "file": "roboto/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/roboto/v51/KFOMCnqEu92Fr1ME7kSn66aGLdTylUAMQXC89YmC2DPNWubEbVmUiAo.woff2",
+          "bytes": 21884,
+          "sha256": "425c0713a8176f92273d378599c7eac57de7fafabd4bd0ed457b70eb8f80d371"
+        }
+      ],
+      "license": {
+        "file": "roboto/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/roboto/OFL.txt",
+        "bytes": 4394,
+        "sha256": "061402327a96aadb0bfb694a960ed289ecd38d383e396243831ab81feb109c41"
+      },
+      "css": "/* Roboto: latin-ext */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/roboto/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Roboto: latin */\n@font-face {\n  font-family: 'Roboto';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/roboto/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "open-sans",
+      "name": "Open Sans",
+      "family": "Open Sans",
+      "files": [
+        {
+          "file": "open-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4uaVIGxA.woff2",
+          "bytes": 15380,
+          "sha256": "c260ffc9d1acb022e1037cb8ffc8baa8fe8c44c2ae74429d3231c7ce6d2b7f21"
+        },
+        {
+          "file": "open-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/opensans/v44/memSYaGs126MiZpBA-UvWbX2vVnXBbObj2OVZyOOSr4dVJWUgsjZ0B4gaVI.woff2",
+          "bytes": 18640,
+          "sha256": "0e44026ad31376af1b56593cd4acb4f353f8e8789c51759e18f64578e4ef296a"
+        }
+      ],
+      "license": {
+        "file": "open-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/opensans/OFL.txt",
+        "bytes": 4389,
+        "sha256": "fbbbcfef55318de350562559b671360de6d597112ecc5c73881b05092db89602"
+      },
+      "css": "/* Open Sans: latin-ext */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/open-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Open Sans: latin */\n@font-face {\n  font-family: 'Open Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/open-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "lato",
+      "name": "Lato",
+      "family": "Lato",
+      "files": [
+        {
+          "file": "lato/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjxAwXjeu.woff2",
+          "bytes": 5612,
+          "sha256": "8b9fc9737043f88c1a9a7195c27a239bd329cc33d928ffb67736c61ae7a1dbbd"
+        },
+        {
+          "file": "lato/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/lato/v25/S6uyw4BMUTPHjx4wXg.woff2",
+          "bytes": 23580,
+          "sha256": "918b7dc3e2e2d015c16ce08b57bcb64d2253bafc1707658f361e72865498e537"
+        }
+      ],
+      "license": {
+        "file": "lato/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lato/OFL.txt",
+        "bytes": 4407,
+        "sha256": "74ba064d03f1f1c4a952da936c3eb71866c34404916734de3cae73b34357e59e"
+      },
+      "css": "/* Lato: latin-ext */\n@font-face {\n  font-family: 'Lato';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lato/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Lato: latin */\n@font-face {\n  font-family: 'Lato';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lato/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "montserrat",
+      "name": "Montserrat",
+      "family": "Montserrat",
+      "files": [
+        {
+          "file": "montserrat/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw3aXpsog.woff2",
+          "bytes": 32272,
+          "sha256": "30f166cea0894715f7b1342798306dd4206bc1d0331440d543f6e7f7fff04539"
+        },
+        {
+          "file": "montserrat/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/montserrat/v31/JTUHjIg1_i6t8kCHKm4532VJOt5-QNFgpCtr6Hw5aXo.woff2",
+          "bytes": 18780,
+          "sha256": "e66bcd2761ab6924b25ce70dafe10e57a39193c4fea1516730bd9cb5240af6c8"
+        }
+      ],
+      "license": {
+        "file": "montserrat/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/montserrat/OFL.txt",
+        "bytes": 4400,
+        "sha256": "8b7141c03fa4f8d44e6345d5d4931709290f0f67875e452e95ac1fd3a027802e"
+      },
+      "css": "/* Montserrat: latin-ext */\n@font-face {\n  font-family: 'Montserrat';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/montserrat/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Montserrat: latin */\n@font-face {\n  font-family: 'Montserrat';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/montserrat/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "poppins",
+      "name": "Poppins",
+      "family": "Poppins",
+      "files": [
+        {
+          "file": "poppins/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJnecmNE.woff2",
+          "bytes": 5644,
+          "sha256": "0b1fcab42c18b69bcfe9ce4799fcbff5af1621c53ffcfdc4723c6f5ec4ee3ffb"
+        },
+        {
+          "file": "poppins/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/poppins/v24/pxiEyp8kv8JHgFVrJJfecg.woff2",
+          "bytes": 7884,
+          "sha256": "7d93459d86585bfcdbb7e0376056226adb25821ee54b96236fe2123e9560929f"
+        }
+      ],
+      "license": {
+        "file": "poppins/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/OFL.txt",
+        "bytes": 4385,
+        "sha256": "6be04893d770899a015649c7aa3b582f871b272f8747a92b78b17c3e5c8b2573"
+      },
+      "css": "/* Poppins: latin-ext */\n@font-face {\n  font-family: 'Poppins';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/poppins/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Poppins: latin */\n@font-face {\n  font-family: 'Poppins';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/poppins/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "nunito",
+      "name": "Nunito",
+      "family": "Nunito",
+      "files": [
+        {
+          "file": "nunito/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDLshdTo3j77e.woff2",
+          "bytes": 15888,
+          "sha256": "67250a41de218bef49c04ea88c3d73c5756ad750a182209a560e1a521323a680"
+        },
+        {
+          "file": "nunito/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/nunito/v32/XRXI3I6Li01BKofiOc5wtlZ2di8HDLshdTQ3jw.woff2",
+          "bytes": 16316,
+          "sha256": "a5906e15ceb68f73d3b2c2076b4057c3f6ed401186d56283b45ce12944ca0735"
+        }
+      ],
+      "license": {
+        "file": "nunito/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/nunito/OFL.txt",
+        "bytes": 4385,
+        "sha256": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65"
+      },
+      "css": "/* Nunito: latin-ext */\n@font-face {\n  font-family: 'Nunito';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/nunito/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Nunito: latin */\n@font-face {\n  font-family: 'Nunito';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/nunito/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "raleway",
+      "name": "Raleway",
+      "family": "Raleway",
+      "files": [
+        {
+          "file": "raleway/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaorCGPrEHJA.woff2",
+          "bytes": 17012,
+          "sha256": "e8ab3804b770bc1f6ee998bdcaa28e05d02346654356869ae726469e5148dd0d"
+        },
+        {
+          "file": "raleway/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/raleway/v37/1Ptxg8zYS_SKggPN4iEgvnHyvveLxVvaorCIPrE.woff2",
+          "bytes": 22408,
+          "sha256": "2318962e7930f55b45907ee85a6b6165ca3bba437b05ca17068a5c876d3de18b"
+        }
+      ],
+      "license": {
+        "file": "raleway/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/raleway/OFL.txt",
+        "bytes": 4497,
+        "sha256": "7e946cf1171784d1015279e7dc35f827957a6b5d1f1f659ae0c98e5f5e37ed9b"
+      },
+      "css": "/* Raleway: latin-ext */\n@font-face {\n  font-family: 'Raleway';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/raleway/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Raleway: latin */\n@font-face {\n  font-family: 'Raleway';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/raleway/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "ubuntu",
+      "name": "Ubuntu",
+      "family": "Ubuntu",
+      "files": [
+        {
+          "file": "ubuntu/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKcQ72j00.woff2",
+          "bytes": 46980,
+          "sha256": "7db064fa5c5d305d684608744d621aa724ec4f1c6b00bb647697f4d8d3e78df1"
+        },
+        {
+          "file": "ubuntu/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ubuntu/v21/4iCs6KVjbNBYlgoKfw72.woff2",
+          "bytes": 34924,
+          "sha256": "dabae363ac0ae6c3b2a137a32f7132b42520a8af252f87aa6c2198f2a79cf91c"
+        }
+      ],
+      "license": {
+        "file": "ubuntu/UFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ufl/ubuntu/UFL.txt",
+        "bytes": 4673,
+        "sha256": "2f0015108d68627bd788d313f529c21ff4da2c2c42a5e1f3883acc83480f9002"
+      },
+      "css": "/* Ubuntu: latin-ext */\n@font-face {\n  font-family: 'Ubuntu';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ubuntu/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Ubuntu: latin */\n@font-face {\n  font-family: 'Ubuntu';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ubuntu/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "merriweather",
+      "name": "Merriweather",
+      "family": "Merriweather",
+      "files": [
+        {
+          "file": "merriweather/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweather/v33/u-4D0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiScCmDxhtNOKl8yDr3icaGl31GvU.woff2",
+          "bytes": 42952,
+          "sha256": "be42f8d64ab6410fd300c4d352d9a0943cc1c3b4eb74016b73bcf6b252d74ac5"
+        },
+        {
+          "file": "merriweather/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/merriweather/v33/u-4D0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiScCmDxhtNOKl8yDr3icaFF31.woff2",
+          "bytes": 49168,
+          "sha256": "66f5bd22d738a801a9e58d71920559743b0baaced04be299e3c4feca3dce3556"
+        }
+      ],
+      "license": {
+        "file": "merriweather/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/merriweather/OFL.txt",
+        "bytes": 4438,
+        "sha256": "715bd349bfa6116f99e351e1548321dcfa25b91df65502d22ca8d624557697d2"
+      },
+      "css": "/* Merriweather: latin-ext */\n@font-face {\n  font-family: 'Merriweather';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/merriweather/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Merriweather: latin */\n@font-face {\n  font-family: 'Merriweather';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/merriweather/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "playfair-display",
+      "name": "Playfair Display",
+      "family": "Playfair Display",
+      "files": [
+        {
+          "file": "playfair-display/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDZbtPY_Q.woff2",
+          "bytes": 12336,
+          "sha256": "b13dce34203d893eb00980383bc5abf8b75c9eb1f59c3a630e9fc8baf2e9984f"
+        },
+        {
+          "file": "playfair-display/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/playfairdisplay/v40/nuFvD-vYSZviVYUb_rj3ij__anPXJzDwcbmjWBN2PKdFvXDXbtM.woff2",
+          "bytes": 21856,
+          "sha256": "1fe9ad5d8b2ebd8ecb8fbd05bed1e3fdfa52dae3f1a04e1c219918442fe9394d"
+        }
+      ],
+      "license": {
+        "file": "playfair-display/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/playfairdisplay/OFL.txt",
+        "bytes": 4449,
+        "sha256": "566be814f8e96e93dfa16101331557eb6b5467e9e03f627c0910fe93ca12300e"
+      },
+      "css": "/* Playfair Display: latin-ext */\n@font-face {\n  font-family: 'Playfair Display';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/playfair-display/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Playfair Display: latin */\n@font-face {\n  font-family: 'Playfair Display';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/playfair-display/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "lora",
+      "name": "Lora",
+      "family": "Lora",
+      "files": [
+        {
+          "file": "lora/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJPkq1umA.woff2",
+          "bytes": 12016,
+          "sha256": "525551030c504c0eb42d71b48ce10027e4431bd405d6cd04c468a535ce8d961b"
+        },
+        {
+          "file": "lora/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/lora/v37/0QI6MX1D_JOuGQbT0gvTJPa787weuxJBkq0.woff2",
+          "bytes": 21148,
+          "sha256": "ac079950fd9885261c0f73d9e87233f31b5427333ce0eb20e26c119458493c40"
+        }
+      ],
+      "license": {
+        "file": "lora/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lora/OFL.txt",
+        "bytes": 4423,
+        "sha256": "1d9a970809ac804b582a6ce7f0ebc4e7fefcbfd7ff6299cad35ee656a21be716"
+      },
+      "css": "/* Lora: latin-ext */\n@font-face {\n  font-family: 'Lora';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lora/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Lora: latin */\n@font-face {\n  font-family: 'Lora';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lora/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "pt-serif",
+      "name": "PT Serif",
+      "family": "PT Serif",
+      "files": [
+        {
+          "file": "pt-serif/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFYzr-tdg.woff2",
+          "bytes": 21548,
+          "sha256": "2d7cdb9a975f016db59cb42a61df1b21889842b3ed4e2226f270f4b1349cf704"
+        },
+        {
+          "file": "pt-serif/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ptserif/v19/EJRVQgYoZZY2vCFuvAFWzr8.woff2",
+          "bytes": 33116,
+          "sha256": "4271064a37f3ffc0aac5f3806db8a72acc23e19447d1804e4e80d8796cbf6330"
+        }
+      ],
+      "license": {
+        "file": "pt-serif/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ptserif/OFL.txt",
+        "bytes": 4434,
+        "sha256": "ddf311c28ddf5a5ad9747649837346b67bed9d356789c3072bb27dbce49e514d"
+      },
+      "css": "/* PT Serif: latin-ext */\n@font-face {\n  font-family: 'PT Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/pt-serif/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* PT Serif: latin */\n@font-face {\n  font-family: 'PT Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/pt-serif/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "libre-baskerville",
+      "name": "Libre Baskerville",
+      "family": "Libre Baskerville",
+      "files": [
+        {
+          "file": "libre-baskerville/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4iAANPjuM.woff2",
+          "bytes": 21272,
+          "sha256": "3fc071cd0f715bfcf79df9aa61fe6112278ac62f859b486d3956fe19b64a02fb"
+        },
+        {
+          "file": "libre-baskerville/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/librebaskerville/v24/kmKUZrc3Hgbbcjq75U4uslyuy4kn0olVQ-LglH6T17uj8Q4iDgNP.woff2",
+          "bytes": 20108,
+          "sha256": "3eb80fbca70498126925ce16ff5c20b2fa35e67ae7123ddb46302d2778dfbf0e"
+        }
+      ],
+      "license": {
+        "file": "libre-baskerville/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/librebaskerville/OFL.txt",
+        "bytes": 4542,
+        "sha256": "3624eddd4c8f8a908130a417ae7cd089c9da69899c4e0ca1a5217d0a6fae16fd"
+      },
+      "css": "/* Libre Baskerville: latin-ext */\n@font-face {\n  font-family: 'Libre Baskerville';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/libre-baskerville/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Libre Baskerville: latin */\n@font-face {\n  font-family: 'Libre Baskerville';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/libre-baskerville/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "crimson-text",
+      "name": "Crimson Text",
+      "family": "Crimson Text",
+      "files": [
+        {
+          "file": "crimson-text/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJfYQhTM_I.woff2",
+          "bytes": 20212,
+          "sha256": "9a0af7542e58cbc60a7556c502238e1bb7577937d63aa09e2a50c963aef2231a"
+        },
+        {
+          "file": "crimson-text/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/crimsontext/v19/wlp2gwHKFkZgtmSR3NB0oRJfbwhT.woff2",
+          "bytes": 25184,
+          "sha256": "538c7067580f457dd3dd98ebaabeb19405c12bdd01674d3db8fd9948ee73c862"
+        }
+      ],
+      "license": {
+        "file": "crimson-text/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/crimsontext/OFL.txt",
+        "bytes": 4393,
+        "sha256": "50fd67cddc097377a5c871e8452b778bc5aedfa3480a705cb27c5e3a078218df"
+      },
+      "css": "/* Crimson Text: latin-ext */\n@font-face {\n  font-family: 'Crimson Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/crimson-text/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Crimson Text: latin */\n@font-face {\n  font-family: 'Crimson Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/crimson-text/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "eb-garamond",
+      "name": "EB Garamond",
+      "family": "EB Garamond",
+      "files": [
+        {
+          "file": "eb-garamond/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RkCo9_S6w.woff2",
+          "bytes": 56964,
+          "sha256": "9a1335bd850842fd21a977a8e8a1249e20b3ed7cd405f18ba1d2177044e9a8ea"
+        },
+        {
+          "file": "eb-garamond/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ebgaramond/v33/SlGDmQSNjdsmc35JDF1K5E55YMjF_7DPuGi-6_RkBI9_.woff2",
+          "bytes": 23820,
+          "sha256": "912929dba0faab5e151849ea5e988adba3080ad6d2bcc4dbff27aa427896498d"
+        }
+      ],
+      "license": {
+        "file": "eb-garamond/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ebgaramond/OFL.txt",
+        "bytes": 4398,
+        "sha256": "0985066662eb755ed3683ae5482a81a9195b49ce3f7e165cc2388b3dbece7dd7"
+      },
+      "css": "/* EB Garamond: latin-ext */\n@font-face {\n  font-family: 'EB Garamond';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/eb-garamond/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* EB Garamond: latin */\n@font-face {\n  font-family: 'EB Garamond';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/eb-garamond/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "cormorant-garamond",
+      "name": "Cormorant Garamond",
+      "family": "Cormorant Garamond",
+      "files": [
+        {
+          "file": "cormorant-garamond/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86KnrOiss4.woff2",
+          "bytes": 19888,
+          "sha256": "375a088756d1cb10eb91a9a7de18ad5e9858689abe76496dd78e560fef0bbebb"
+        },
+        {
+          "file": "cormorant-garamond/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/cormorantgaramond/v21/co3umX5slCNuHLi8bLeY9MK7whWMhyjypVO7abI26QOD_v86KnTOig.woff2",
+          "bytes": 22876,
+          "sha256": "8048ac209bec741e1c29cd0cfac5aac1c0c2ba8c3ddbd4a58fa9bd92ef5c63c2"
+        }
+      ],
+      "license": {
+        "file": "cormorant-garamond/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cormorantgaramond/OFL.txt",
+        "bytes": 4387,
+        "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+      },
+      "css": "/* Cormorant Garamond: latin-ext */\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cormorant-garamond/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Cormorant Garamond: latin */\n@font-face {\n  font-family: 'Cormorant Garamond';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cormorant-garamond/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "bitter",
+      "name": "Bitter",
+      "family": "Bitter",
+      "files": [
+        {
+          "file": "bitter/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/bitter/v42/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8fbfOLbOXWh2.woff2",
+          "bytes": 17912,
+          "sha256": "9412cae577a4776cd086c9cb4cbfab5f08fdf40fab69729d130083aef2f6fbfc"
+        },
+        {
+          "file": "bitter/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/bitter/v42/raxhHiqOu8IVPmnRc6SY1KXhnF_Y8fbfOLjOXQ.woff2",
+          "bytes": 18568,
+          "sha256": "a9960fdb72f913dc0ccd67dbf6c520f720123bd1a4542cb05555e7ebb2dae42f"
+        }
+      ],
+      "license": {
+        "file": "bitter/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/bitter/OFL.txt",
+        "bytes": 4424,
+        "sha256": "152a1e283e23b42c4940da4c72f2f5bebaa17969cb77c76d7af05903846006f1"
+      },
+      "css": "/* Bitter: latin-ext */\n@font-face {\n  font-family: 'Bitter';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/bitter/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Bitter: latin */\n@font-face {\n  font-family: 'Bitter';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/bitter/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "spectral",
+      "name": "Spectral",
+      "family": "Spectral",
+      "files": [
+        {
+          "file": "spectral/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M3knj-SA.woff2",
+          "bytes": 20240,
+          "sha256": "fc4b2566ccd9714a72c2137f822311cb0131296c83c8ee93848ae6f887969e85"
+        },
+        {
+          "file": "spectral/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/spectral/v15/rnCr-xNNww_2s0amA9M5kng.woff2",
+          "bytes": 21696,
+          "sha256": "cf8daee3b83c1e662196c6e34e444bc41344d54bfeb4fb5351e197de6ce94539"
+        }
+      ],
+      "license": {
+        "file": "spectral/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spectral/OFL.txt",
+        "bytes": 4392,
+        "sha256": "501d6ceca8e552630fe3aa9442b9a818565680a1a2f79f3fb8c13d6f309a9e98"
+      },
+      "css": "/* Spectral: latin-ext */\n@font-face {\n  font-family: 'Spectral';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/spectral/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Spectral: latin */\n@font-face {\n  font-family: 'Spectral';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/spectral/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "alegreya",
+      "name": "Alegreya",
+      "family": "Alegreya",
+      "files": [
+        {
+          "file": "alegreya/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/alegreya/v41/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNG9hU49aqjgSE.woff2",
+          "bytes": 19920,
+          "sha256": "2f7d416d7c40459b8f24ee9f4d2e14b963b29c67912de517615a2f2cfe292aa4"
+        },
+        {
+          "file": "alegreya/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/alegreya/v41/4UacrEBBsBhlBjvfkQjt71kZfyBzPgNG9hU4-6qj.woff2",
+          "bytes": 22884,
+          "sha256": "7cbcf38a5ef682a8b9e2ef4a330b31a08b33bf1ae08e338267c0d1292479c68a"
+        }
+      ],
+      "license": {
+        "file": "alegreya/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/alegreya/OFL.txt",
+        "bytes": 4395,
+        "sha256": "f6f60d5d4cf4f4b1fc4e41353c897a2f5a16e6396c0cd8fa8bdfd2f4586a9a68"
+      },
+      "css": "/* Alegreya: latin-ext */\n@font-face {\n  font-family: 'Alegreya';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/alegreya/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Alegreya: latin */\n@font-face {\n  font-family: 'Alegreya';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/alegreya/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "vollkorn",
+      "name": "Vollkorn",
+      "family": "Vollkorn",
+      "files": [
+        {
+          "file": "vollkorn/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/vollkorn/v30/0ybgGDoxxrvAnPhYGzMlQLzuMasz6Df2MHGeEGmcIbA.woff2",
+          "bytes": 21460,
+          "sha256": "2f25d18fc8d0e633e1590570646df55ebc674157aab380e5b65722a0875c27a0"
+        },
+        {
+          "file": "vollkorn/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/vollkorn/v30/0ybgGDoxxrvAnPhYGzMlQLzuMasz6Df2MHGeHmmc.woff2",
+          "bytes": 25448,
+          "sha256": "dce19b6da3afe25af6cee9ec697877f92d95b6ed2617da67a5e7d5b8d7a857c9"
+        }
+      ],
+      "license": {
+        "file": "vollkorn/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/vollkorn/OFL.txt",
+        "bytes": 4489,
+        "sha256": "53f9c99fa3d47f7d632a42ee7bab4a834a60a744f6026d676c3a223cef2b2ef3"
+      },
+      "css": "/* Vollkorn: latin-ext */\n@font-face {\n  font-family: 'Vollkorn';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/vollkorn/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Vollkorn: latin */\n@font-face {\n  font-family: 'Vollkorn';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/vollkorn/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "noto-serif",
+      "name": "Noto Serif",
+      "family": "Noto Serif",
+      "files": [
+        {
+          "file": "noto-serif/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZqFCTyccKtq8.woff2",
+          "bytes": 60236,
+          "sha256": "536857e8de0e3b12176fefbf1233a294c7dece1f2f4d018d26cb386a8de75cd0"
+        },
+        {
+          "file": "noto-serif/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/notoserif/v33/ga6iaw1J5X9T9RW6j9bNVls-hfgvz8JcMofYTa32J4wsL2JAlAhZqFCTx8cK.woff2",
+          "bytes": 14400,
+          "sha256": "4c0cbe3eec50d260754d681c17ee2af49a43d7fd93ce42877f665fcb1a889b87"
+        }
+      ],
+      "license": {
+        "file": "noto-serif/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notoserif/OFL.txt",
+        "bytes": 4396,
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "css": "/* Noto Serif: latin-ext */\n@font-face {\n  font-family: 'Noto Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-serif/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Noto Serif: latin */\n@font-face {\n  font-family: 'Noto Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-serif/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "noto-sans",
+      "name": "Noto Sans",
+      "family": "Noto Sans",
+      "files": [
+        {
+          "file": "noto-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/notosans/v42/o-0mIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjcz6L1SoM-jCpoiyD9A-9U6VLKzA.woff2",
+          "bytes": 55640,
+          "sha256": "c8e6bf928ae88c948ebc49dbe1df01ea5505d12408904ea3302309b26487fbca"
+        },
+        {
+          "file": "noto-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/notosans/v42/o-0mIpQlx3QUlC5A4PNB6Ryti20_6n1iPHjcz6L1SoM-jCpoiyD9A-9a6VI.woff2",
+          "bytes": 13120,
+          "sha256": "09aee8065d25508f23a4c3d92cd777ac869c52d93fd868a88f025d888a7937d6"
+        }
+      ],
+      "license": {
+        "file": "noto-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosans/OFL.txt",
+        "bytes": 4396,
+        "sha256": "cee9892f9f0cc8fe882c9e9537ee6a89621d86ee7ceaf70b02e2b2b1c25c061a"
+      },
+      "css": "/* Noto Sans: latin-ext */\n@font-face {\n  font-family: 'Noto Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Noto Sans: latin */\n@font-face {\n  font-family: 'Noto Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "source-sans-3",
+      "name": "Source Sans 3",
+      "family": "Source Sans 3",
+      "files": [
+        {
+          "file": "source-sans-3/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Ky462EE9CsKng.woff2",
+          "bytes": 33024,
+          "sha256": "f5706bb057951632456ecbc496dfd01f0e1598718cb31c464c74a6b1fe79c837"
+        },
+        {
+          "file": "source-sans-3/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/sourcesans3/v20/nwpBtKy2OAdR1K-IwhWudF-R9QMylBJAV3Bo8Ky462EK9Cs.woff2",
+          "bytes": 15696,
+          "sha256": "0f73f35e08cde0a2f10c109c6e01d71459d97e4099ecd9a50f1b6c0209e4de2b"
+        }
+      ],
+      "license": {
+        "file": "source-sans-3/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcesans3/OFL.txt",
+        "bytes": 4579,
+        "sha256": "09746787287a289323b0ec3cff4d1a4a801331b82b7207c1e186f5d26619a392"
+      },
+      "css": "/* Source Sans 3: latin-ext */\n@font-face {\n  font-family: 'Source Sans 3';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-sans-3/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Source Sans 3: latin */\n@font-face {\n  font-family: 'Source Sans 3';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-sans-3/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "source-serif-4",
+      "name": "Source Serif 4",
+      "family": "Source Serif 4",
+      "files": [
+        {
+          "file": "source-serif-4/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqnhVdDtwG.woff2",
+          "bytes": 17844,
+          "sha256": "78ff74ea29d0cc5594ff9efd5c0a30911691b89e9021e7bcf118b95e285e007f"
+        },
+        {
+          "file": "source-serif-4/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/sourceserif4/v15/vEFy2_tTDB4M7-auWDN0ahZJW3IX2ih5nk3AucvUHf6OAVIJmeUDygwjihdqnhtdDg.woff2",
+          "bytes": 20088,
+          "sha256": "02194deb92d3975dd30e11a3824a1f1db32b48c93654e60560cb81ce8e7b5f95"
+        }
+      ],
+      "license": {
+        "file": "source-serif-4/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourceserif4/OFL.txt",
+        "bytes": 4400,
+        "sha256": "5f94c3fd3a23131a417ab5a0c8452de57e70c3cfb9f604d88241f7065ebf9fd9"
+      },
+      "css": "/* Source Serif 4: latin-ext */\n@font-face {\n  font-family: 'Source Serif 4';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-serif-4/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Source Serif 4: latin */\n@font-face {\n  font-family: 'Source Serif 4';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-serif-4/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "work-sans",
+      "name": "Work Sans",
+      "family": "Work Sans",
+      "files": [
+        {
+          "file": "work-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXBiEJpp_c.woff2",
+          "bytes": 15296,
+          "sha256": "7b2538119da8724c4678021a93a1b1959c0d9c99444e3c6871381ec89fba5949"
+        },
+        {
+          "file": "work-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/worksans/v24/QGY_z_wNahGAdqQ43RhVcIgYT2Xz5u32K0nXBi8Jpg.woff2",
+          "bytes": 19900,
+          "sha256": "418b06936717d2e9b6c7a1fb61acb7e2f40030be4b230452f96505230e7b6b41"
+        }
+      ],
+      "license": {
+        "file": "work-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/worksans/OFL.txt",
+        "bytes": 4396,
+        "sha256": "749aca05078664ce682dce1b1b10096ac397cb088c1a6df4e1bb56f0092a9272"
+      },
+      "css": "/* Work Sans: latin-ext */\n@font-face {\n  font-family: 'Work Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/work-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Work Sans: latin */\n@font-face {\n  font-family: 'Work Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/work-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "dm-sans",
+      "name": "DM Sans",
+      "family": "DM Sans",
+      "files": [
+        {
+          "file": "dm-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxRR232VGM.woff2",
+          "bytes": 7364,
+          "sha256": "962730c6ff7595f9499b0d963a3bccb2139d793f0fb31fbd87aed1881c020e0a"
+        },
+        {
+          "file": "dm-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/dmsans/v17/rP2tp2ywxg089UriI5-g4vlH9VoD8CmcqZG40F9JadbnoEwAopxRSW32.woff2",
+          "bytes": 14200,
+          "sha256": "4ab51eb2cd7305d177187908d6397474d4520663f6c6e572feb0a64f4fa80006"
+        }
+      ],
+      "license": {
+        "file": "dm-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dmsans/OFL.txt",
+        "bytes": 4482,
+        "sha256": "9af36190332437f5ecd09974de43c1f7c77a310a996cdd8ceb25628b458840e1"
+      },
+      "css": "/* DM Sans: latin-ext */\n@font-face {\n  font-family: 'DM Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/dm-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* DM Sans: latin */\n@font-face {\n  font-family: 'DM Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/dm-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "manrope",
+      "name": "Manrope",
+      "family": "Manrope",
+      "files": [
+        {
+          "file": "manrope/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FN_M-bnBeA.woff2",
+          "bytes": 8292,
+          "sha256": "72c5354a6f814f3bd38dc3d8caee774f7557b301e69d8428e677b7b73d58d9ee"
+        },
+        {
+          "file": "manrope/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/manrope/v20/xn7_YHE41ni1AdIRqAuZuw1Bx9mbZk79FN_C-bk.woff2",
+          "bytes": 14108,
+          "sha256": "849290ef12a2eeb9af5c11924120d11aa4ae8b435ed3347d7fc8bc240c293ca3"
+        }
+      ],
+      "license": {
+        "file": "manrope/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/manrope/OFL.txt",
+        "bytes": 4387,
+        "sha256": "58172e0c0fac2cda8a37b348164bb55e44b0e69051e557e92b1d3f6910141f7b"
+      },
+      "css": "/* Manrope: latin-ext */\n@font-face {\n  font-family: 'Manrope';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/manrope/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Manrope: latin */\n@font-face {\n  font-family: 'Manrope';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/manrope/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "rubik",
+      "name": "Rubik",
+      "family": "Rubik",
+      "files": [
+        {
+          "file": "rubik/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4iFUkU1Z4Y.woff2",
+          "bytes": 17400,
+          "sha256": "1e1a701be3e361cc048e788a09cf16ac7e051f15e2dcd43c45433ab1e5e03d10"
+        },
+        {
+          "file": "rubik/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4iFWUU1Z4Y.woff2",
+          "bytes": 10632,
+          "sha256": "2dc903d8c5a354c71f7d2837627272f939eb10a5efdf74e1c981489fb8015cf3"
+        },
+        {
+          "file": "rubik/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/rubik/v31/iJWZBXyIfDnIV5PNhY1KTN7Z-Yh-B4iFV0U1.woff2",
+          "bytes": 18936,
+          "sha256": "82ac0e78285c43d0cd203427c57ab30fb07b18f8e6166045f729442eb1abfa26"
+        }
+      ],
+      "license": {
+        "file": "rubik/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/rubik/OFL.txt",
+        "bytes": 4384,
+        "sha256": "472cbe7c25441df63e9c7864b43eb3c0f4b3df950c66a76224e6cfe1eae843fb"
+      },
+      "css": "/* Rubik: arabic */\n@font-face {\n  font-family: 'Rubik';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/rubik/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Rubik: latin-ext */\n@font-face {\n  font-family: 'Rubik';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/rubik/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Rubik: latin */\n@font-face {\n  font-family: 'Rubik';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/rubik/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "karla",
+      "name": "Karla",
+      "family": "Karla",
+      "files": [
+        {
+          "file": "karla/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/karla/v33/qkBIXvYC6trAT55ZBi1ueQVIjQTD-JqaHUlKd7c.woff2",
+          "bytes": 6868,
+          "sha256": "05e8651a2112b2df072c87d3df85fabf8a08e7def31ae5dc89a9baaf4b7d3035"
+        },
+        {
+          "file": "karla/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/karla/v33/qkBIXvYC6trAT55ZBi1ueQVIjQTD-JqaE0lK.woff2",
+          "bytes": 13140,
+          "sha256": "250bb48fdea5ba354fa85161f3877121ef679c6f7a1ef3d8f173fb8979628906"
+        }
+      ],
+      "license": {
+        "file": "karla/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/karla/OFL.txt",
+        "bytes": 4384,
+        "sha256": "edf2c840acb9570fe02f40721126aa0da4e4011a0030cc6dce30780569f609b6"
+      },
+      "css": "/* Karla: latin-ext */\n@font-face {\n  font-family: 'Karla';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/karla/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Karla: latin */\n@font-face {\n  font-family: 'Karla';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/karla/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "mulish",
+      "name": "Mulish",
+      "family": "Mulish",
+      "files": [
+        {
+          "file": "mulish/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/mulish/v18/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNR8amvG4w-.woff2",
+          "bytes": 13060,
+          "sha256": "ad05a0fffeac86221e677911635128bcd9b20ec4f2b5a0924007c47f57a67b72"
+        },
+        {
+          "file": "mulish/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/mulish/v18/1Ptyg83HX_SGhgqO0yLcmjzUAuWexZNR8aevGw.woff2",
+          "bytes": 13364,
+          "sha256": "95efc771d19900052b360dce91f4043b488b0df7335f7cabf0e03cb69b690027"
+        }
+      ],
+      "license": {
+        "file": "mulish/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/mulish/OFL.txt",
+        "bytes": 4385,
+        "sha256": "097e9ac414d9251c8580c073a13f8899798c66db746de60662148789ca693f19"
+      },
+      "css": "/* Mulish: latin-ext */\n@font-face {\n  font-family: 'Mulish';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/mulish/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Mulish: latin */\n@font-face {\n  font-family: 'Mulish';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/mulish/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "quicksand",
+      "name": "Quicksand",
+      "family": "Quicksand",
+      "files": [
+        {
+          "file": "quicksand/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o58i-wi40.woff2",
+          "bytes": 15288,
+          "sha256": "db0347bb53f618c0d932a128ee262d847a6e7243110e31f869611d1b63450505"
+        },
+        {
+          "file": "quicksand/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/quicksand/v37/6xK-dSZaM9iE8KbpRA_LJ3z8mH9BOJvgkP8o58a-wg.woff2",
+          "bytes": 15776,
+          "sha256": "fee25690fddfdf52d7c88f8460260998c523b762e1a53fc91561b179835e3316"
+        }
+      ],
+      "license": {
+        "file": "quicksand/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/quicksand/OFL.txt",
+        "bytes": 4445,
+        "sha256": "14d28541780d90f6577bb7abcc6f005bf6969614294e75c82abb8758a696ad46"
+      },
+      "css": "/* Quicksand: latin-ext */\n@font-face {\n  font-family: 'Quicksand';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/quicksand/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Quicksand: latin */\n@font-face {\n  font-family: 'Quicksand';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/quicksand/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "comfortaa",
+      "name": "Comfortaa",
+      "family": "Comfortaa",
+      "files": [
+        {
+          "file": "comfortaa/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMDr0fIA9c.woff2",
+          "bytes": 11452,
+          "sha256": "ea0cc351162ecf812809b2d6013675c22047fc4d17eda9448904a40985a132a7"
+        },
+        {
+          "file": "comfortaa/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/comfortaa/v47/1Pt_g8LJRfWJmhDAuUsSQamb1W0lwk4S4WjMDrMfIA.woff2",
+          "bytes": 13576,
+          "sha256": "4e86e54d50483956c59a01b5b671b6807fa7235d94e5716cffc5cf390544b1bc"
+        }
+      ],
+      "license": {
+        "file": "comfortaa/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/comfortaa/OFL.txt",
+        "bytes": 4519,
+        "sha256": "bc85bae0b512b799bbfb2b916e4d0a34cfd963d09778cd783e248b479e67760a"
+      },
+      "css": "/* Comfortaa: latin-ext */\n@font-face {\n  font-family: 'Comfortaa';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/comfortaa/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Comfortaa: latin */\n@font-face {\n  font-family: 'Comfortaa';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/comfortaa/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "josefin-sans",
+      "name": "Josefin Sans",
+      "family": "Josefin Sans",
+      "files": [
+        {
+          "file": "josefin-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_DjQbMhhLzTs.woff2",
+          "bytes": 9788,
+          "sha256": "d2167fee387b1bebb310de8ada44360d543fbedbcb4af9fa21392f6e62732265"
+        },
+        {
+          "file": "josefin-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/josefinsans/v34/Qw3PZQNVED7rKGKxtqIqX5E-AVSJrOCfjY46_DjQbMZhLw.woff2",
+          "bytes": 12372,
+          "sha256": "242e98782313218a60ac5397a94a49bbe4cf3dbf4ca31039acacd801d957b13a"
+        }
+      ],
+      "license": {
+        "file": "josefin-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/josefinsans/OFL.txt",
+        "bytes": 4449,
+        "sha256": "aee5a4081e8a52f80428b30f178b719d115f18dad3e1fa15a986163e1078a85b"
+      },
+      "css": "/* Josefin Sans: latin-ext */\n@font-face {\n  font-family: 'Josefin Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/josefin-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Josefin Sans: latin */\n@font-face {\n  font-family: 'Josefin Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/josefin-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "barlow",
+      "name": "Barlow",
+      "family": "Barlow",
+      "files": [
+        {
+          "file": "barlow/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_Ass52Hs.woff2",
+          "bytes": 14268,
+          "sha256": "122b24bc2a90b0abe189f5229768bf2e9ba641324fe2459b48850079625934f1"
+        },
+        {
+          "file": "barlow/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/barlow/v13/7cHpv4kjgoGqM7E_DMs5.woff2",
+          "bytes": 22196,
+          "sha256": "b0a8ad37ac45f5fb22ced461576db72e44e295107aad7a9c8a7a4bad728fd03b"
+        }
+      ],
+      "license": {
+        "file": "barlow/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlow/OFL.txt",
+        "bytes": 4377,
+        "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      },
+      "css": "/* Barlow: latin-ext */\n@font-face {\n  font-family: 'Barlow';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/barlow/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Barlow: latin */\n@font-face {\n  font-family: 'Barlow';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/barlow/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "barlow-condensed",
+      "name": "Barlow Condensed",
+      "family": "Barlow Condensed",
+      "files": [
+        {
+          "file": "barlow-condensed/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6x_T2kn3.woff2",
+          "bytes": 13924,
+          "sha256": "1eb62753e2922d13801bed22f0a35af396035da04958d4d7fcead522fbaae4ea"
+        },
+        {
+          "file": "barlow-condensed/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/barlowcondensed/v13/HTx3L3I-JCGChYJ8VI-L6OO_au7B6xHT2g.woff2",
+          "bytes": 21164,
+          "sha256": "7fff1bb22e5773f0d1a55d3093068b6dac4539e8bb3ac23fb9f0a729df2c7bb4"
+        }
+      ],
+      "license": {
+        "file": "barlow-condensed/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/barlowcondensed/OFL.txt",
+        "bytes": 4377,
+        "sha256": "186d750eb496a4c17a76385f82be6aea2ac1cf2de074a811d63786cf374ea73f"
+      },
+      "css": "/* Barlow Condensed: latin-ext */\n@font-face {\n  font-family: 'Barlow Condensed';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/barlow-condensed/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Barlow Condensed: latin */\n@font-face {\n  font-family: 'Barlow Condensed';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/barlow-condensed/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "oswald",
+      "name": "Oswald",
+      "family": "Oswald",
+      "files": [
+        {
+          "file": "oswald/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvsUhiZTaR.woff2",
+          "bytes": 11624,
+          "sha256": "6d476422160d95b77d171000b7e8cc5cfd42f1dcb8f89b4d6350c8631a5fe0a3"
+        },
+        {
+          "file": "oswald/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/oswald/v57/TK3_WkUHHAIjg75cFRf3bXL8LICs1_FvsUZiZQ.woff2",
+          "bytes": 12248,
+          "sha256": "e902b779e43944c300cf8ae5e4a1affa68cb8a823fd263dd2f479c4cdfbd213c"
+        }
+      ],
+      "license": {
+        "file": "oswald/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/oswald/OFL.txt",
+        "bytes": 4483,
+        "sha256": "0fd731a904b729a4e02eaf5e8ebd06783edd9abe400e8882760160230675b652"
+      },
+      "css": "/* Oswald: latin-ext */\n@font-face {\n  font-family: 'Oswald';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/oswald/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Oswald: latin */\n@font-face {\n  font-family: 'Oswald';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/oswald/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "bebas-neue",
+      "name": "Bebas Neue",
+      "family": "Bebas Neue",
+      "files": [
+        {
+          "file": "bebas-neue/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXoo9Wdhyzbi.woff2",
+          "bytes": 8928,
+          "sha256": "16c95ce45a2922f52551d38d565d14c92cf257b8f219c89613407d81fdd21a39"
+        },
+        {
+          "file": "bebas-neue/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/bebasneue/v16/JTUSjIg69CK48gW7PXoo9Wlhyw.woff2",
+          "bytes": 13768,
+          "sha256": "a7c90c89240c134f7fdd33d40c000ec90b79d675ea53e8cc5a6d423c073de412"
+        }
+      ],
+      "license": {
+        "file": "bebas-neue/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/bebasneue/OFL.txt",
+        "bytes": 4337,
+        "sha256": "72082f6cb4d04be2ecf7cc7d9e1e7d73787f0af8a5a278a47cade70c16b78341"
+      },
+      "css": "/* Bebas Neue: latin-ext */\n@font-face {\n  font-family: 'Bebas Neue';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/bebas-neue/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Bebas Neue: latin */\n@font-face {\n  font-family: 'Bebas Neue';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/bebas-neue/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "anton",
+      "name": "Anton",
+      "family": "Anton",
+      "files": [
+        {
+          "file": "anton/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3K9-C8QSw.woff2",
+          "bytes": 31356,
+          "sha256": "0d17b7880f389deeb6663a52fa4eadc6d9116bdda725f0aa1f3d404fbb7d3d59"
+        },
+        {
+          "file": "anton/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/anton/v27/1Ptgg87LROyAm3Kz-C8.woff2",
+          "bytes": 18612,
+          "sha256": "d0fa07ff63dd60cbc0e2f58e29c802dca2a5ae0276c999f59c6111ab7bbaec3b"
+        }
+      ],
+      "license": {
+        "file": "anton/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/anton/OFL.txt",
+        "bytes": 4484,
+        "sha256": "ee67e6ee22790b7929f1a3769ca2801d565c64b5a9096942c1adf5596de9c9e4"
+      },
+      "css": "/* Anton: latin-ext */\n@font-face {\n  font-family: 'Anton';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/anton/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Anton: latin */\n@font-face {\n  font-family: 'Anton';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/anton/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "archivo",
+      "name": "Archivo",
+      "family": "Archivo",
+      "files": [
+        {
+          "file": "archivo/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTTNDNZ-RdpF0s.woff2",
+          "bytes": 12928,
+          "sha256": "c7807623d82636e295e0f51ff6dc56e0caa58b9b12600956e90fd9767087ed1a"
+        },
+        {
+          "file": "archivo/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/archivo/v25/k3k6o8UDI-1M0wlSV9XAw6lQkqWY8Q82sJaRE-NWIDdgffTTNDNZ9xdp.woff2",
+          "bytes": 14700,
+          "sha256": "07f9160163da2ec0f6376ef9d27a2bb8163f98019ba798da4baafb154e30056e"
+        }
+      ],
+      "license": {
+        "file": "archivo/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivo/OFL.txt",
+        "bytes": 4388,
+        "sha256": "108b4e57c9c796d3d38d0428ca7ee39de47ad93187302718d9b2d8864b9b716b"
+      },
+      "css": "/* Archivo: latin-ext */\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/archivo/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Archivo: latin */\n@font-face {\n  font-family: 'Archivo';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/archivo/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "archivo-narrow",
+      "name": "Archivo Narrow",
+      "family": "Archivo Narrow",
+      "files": [
+        {
+          "file": "archivo-narrow/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/archivonarrow/v35/tss5ApVBdCYD5Q7hcxTE1ArZ0Zz8oY2KRmwvKhhvLFG6rXmsJCQ.woff2",
+          "bytes": 10756,
+          "sha256": "e34541922a09e3477853bc33465deb78be88f696e635f36c3a06d53e4f39bf7e"
+        },
+        {
+          "file": "archivo-narrow/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/archivonarrow/v35/tss5ApVBdCYD5Q7hcxTE1ArZ0Zz8oY2KRmwvKhhvLFG6o3ms.woff2",
+          "bytes": 11796,
+          "sha256": "50e835187413b9d25833ccd7c9638673e64112aafd64004f48fc613ace27e354"
+        }
+      ],
+      "license": {
+        "file": "archivo-narrow/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/archivonarrow/OFL.txt",
+        "bytes": 4495,
+        "sha256": "b2087ef3fb91248e346600d19021249152a9688efea72905aa1996bb16a4c8de"
+      },
+      "css": "/* Archivo Narrow: latin-ext */\n@font-face {\n  font-family: 'Archivo Narrow';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/archivo-narrow/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Archivo Narrow: latin */\n@font-face {\n  font-family: 'Archivo Narrow';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/archivo-narrow/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "fjalla-one",
+      "name": "Fjalla One",
+      "family": "Fjalla One",
+      "files": [
+        {
+          "file": "fjalla-one/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/fjallaone/v16/Yq6R-LCAWCX3-6Ky7FAFrO96kigt.woff2",
+          "bytes": 25500,
+          "sha256": "a471990041e92fd6a10437c8043cab99b1f5233a57db64b410d065f1ba67652a"
+        },
+        {
+          "file": "fjalla-one/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/fjallaone/v16/Yq6R-LCAWCX3-6Ky7FAFrOF6kg.woff2",
+          "bytes": 45228,
+          "sha256": "96bbdb37b0db8ffc26756924566453f5fdcdf58ada20262cd75071b540361b12"
+        }
+      ],
+      "license": {
+        "file": "fjalla-one/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/fjallaone/OFL.txt",
+        "bytes": 4392,
+        "sha256": "047c204476dacfeddbf93d33ab3d43ba82fb7e66e398fdacfce8e815e9a5c270"
+      },
+      "css": "/* Fjalla One: latin-ext */\n@font-face {\n  font-family: 'Fjalla One';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fjalla-one/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Fjalla One: latin */\n@font-face {\n  font-family: 'Fjalla One';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fjalla-one/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "titillium-web",
+      "name": "Titillium Web",
+      "family": "Titillium Web",
+      "files": [
+        {
+          "file": "titillium-web/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPecZTIAOhVxoMyOr9n_E7fdM3mDbRS.woff2",
+          "bytes": 6820,
+          "sha256": "ecd15a1dce7380c9d4af38ee3dc9bcc4fcd53101040d88abd7ea98968938120c"
+        },
+        {
+          "file": "titillium-web/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/titilliumweb/v19/NaPecZTIAOhVxoMyOr9n_E7fdMPmDQ.woff2",
+          "bytes": 12344,
+          "sha256": "861b80b49d2a634d8746e2e45c672309d9ba69a2fdd95da2af034d7a1d09b3f9"
+        }
+      ],
+      "license": {
+        "file": "titillium-web/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/titilliumweb/OFL.txt",
+        "bytes": 4523,
+        "sha256": "c0562e066174197902a4a10606673d189f067970ef89c6013943b9cf182aadbc"
+      },
+      "css": "/* Titillium Web: latin-ext */\n@font-face {\n  font-family: 'Titillium Web';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/titillium-web/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Titillium Web: latin */\n@font-face {\n  font-family: 'Titillium Web';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/titillium-web/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "exo-2",
+      "name": "Exo 2",
+      "family": "Exo 2",
+      "files": [
+        {
+          "file": "exo-2/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/exo2/v26/7cH1v4okm5zmbvwkAx_sfcEuiD8jvvKsN9C_nps.woff2",
+          "bytes": 13336,
+          "sha256": "151e5e35844527fd849ea278bf738b032d59f8f2f377827b3674766497663440"
+        },
+        {
+          "file": "exo-2/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/exo2/v26/7cH1v4okm5zmbvwkAx_sfcEuiD8jvvKsOdC_.woff2",
+          "bytes": 16720,
+          "sha256": "49c9cd329161f5c5feed3ae80a788199f2dce127c00828e027a61261cf602491"
+        }
+      ],
+      "license": {
+        "file": "exo-2/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/exo2/OFL.txt",
+        "bytes": 4386,
+        "sha256": "7f95a8eeecc6904ffc81cd10cc8ebc7fcee72a67922924bf45f02dff03b88127"
+      },
+      "css": "/* Exo 2: latin-ext */\n@font-face {\n  font-family: 'Exo 2';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/exo-2/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Exo 2: latin */\n@font-face {\n  font-family: 'Exo 2';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/exo-2/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "rajdhani",
+      "name": "Rajdhani",
+      "family": "Rajdhani",
+      "files": [
+        {
+          "file": "rajdhani/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/rajdhani/v17/LDIxapCSOBg7S-QT7p4JM-aUWA.woff2",
+          "bytes": 12388,
+          "sha256": "90721cae01bf677b419b28fec9896e50923c9e956817b85f4b6ab1e5ad028a56"
+        },
+        {
+          "file": "rajdhani/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/rajdhani/v17/LDIxapCSOBg7S-QT7p4HM-Y.woff2",
+          "bytes": 14976,
+          "sha256": "759a9000e47b028799d7a4ca602634a7ac7adf415775df070a335d18d9b66f38"
+        }
+      ],
+      "license": {
+        "file": "rajdhani/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/rajdhani/OFL.txt",
+        "bytes": 4373,
+        "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f"
+      },
+      "css": "/* Rajdhani: latin-ext */\n@font-face {\n  font-family: 'Rajdhani';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/rajdhani/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Rajdhani: latin */\n@font-face {\n  font-family: 'Rajdhani';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/rajdhani/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "space-grotesk",
+      "name": "Space Grotesk",
+      "family": "Space Grotesk",
+      "files": [
+        {
+          "file": "space-grotesk/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj7oUXsqPMBTTA.woff2",
+          "bytes": 12256,
+          "sha256": "a6658ce608a36f9ece7a65842725deebeb5f01df2debeb696b79c8536bf2ddc8"
+        },
+        {
+          "file": "space-grotesk/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/spacegrotesk/v22/V8mQoQDjQSkFtoMM3T6r8E7mF71Q-gOoraIAEj7oUXskPMA.woff2",
+          "bytes": 13388,
+          "sha256": "65fd17fcbd2e2f522940b5f67ead3d23329e02891aa5495e74d11a499c0b0673"
+        }
+      ],
+      "license": {
+        "file": "space-grotesk/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacegrotesk/OFL.txt",
+        "bytes": 4495,
+        "sha256": "564ce565c371c5e5bbf286006565a7c9aa55a9f56e7ca58d56e05d649dd61a72"
+      },
+      "css": "/* Space Grotesk: latin-ext */\n@font-face {\n  font-family: 'Space Grotesk';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/space-grotesk/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Space Grotesk: latin */\n@font-face {\n  font-family: 'Space Grotesk';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/space-grotesk/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "sora",
+      "name": "Sora",
+      "family": "Sora",
+      "files": [
+        {
+          "file": "sora/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSdSnk-DKQJRBg.woff2",
+          "bytes": 7340,
+          "sha256": "959432bc9e83bb9471e25d5f256ac1190bf5422043f25a97ff69dcf8d6b73463"
+        },
+        {
+          "file": "sora/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/sora/v17/xMQOuFFYT72X5wkB_18qmnndmSdSnk-NKQI.woff2",
+          "bytes": 14724,
+          "sha256": "98141d7eaa6e9ee35e0827d279018cd33c3e59c6650541ec7de1c692efd93942"
+        }
+      ],
+      "license": {
+        "file": "sora/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sora/OFL.txt",
+        "bytes": 4385,
+        "sha256": "ba0b9729c9428ba79a0459ab8ec575791b51509dbec213e383d0316d37fec299"
+      },
+      "css": "/* Sora: latin-ext */\n@font-face {\n  font-family: 'Sora';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/sora/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Sora: latin */\n@font-face {\n  font-family: 'Sora';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/sora/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "outfit",
+      "name": "Outfit",
+      "family": "Outfit",
+      "files": [
+        {
+          "file": "outfit/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4i0ExAo.woff2",
+          "bytes": 6380,
+          "sha256": "e279fd5005b5936e4f4d20fd21e1fdd6a35d724ff576623d31e7c425c356b7ac"
+        },
+        {
+          "file": "outfit/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/outfit/v15/QGYyz_MVcBeNP4NjuGObqx1XmO1I4TC1O4a0Ew.woff2",
+          "bytes": 14032,
+          "sha256": "71f028fd2349990b3f8aa643abe767e82e0f596be407ae66f0004ff164121bdb"
+        }
+      ],
+      "license": {
+        "file": "outfit/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/outfit/OFL.txt",
+        "bytes": 4389,
+        "sha256": "c676351bf8576b9aba743cd5eaa8c0e7ee0d51f805d720447b4df4ddb6a2e416"
+      },
+      "css": "/* Outfit: latin-ext */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/outfit/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Outfit: latin */\n@font-face {\n  font-family: 'Outfit';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/outfit/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "urbanist",
+      "name": "Urbanist",
+      "family": "Urbanist",
+      "files": [
+        {
+          "file": "urbanist/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/urbanist/v18/L0xjDF02iFML4hGCyOCpRdycFsGxSrqDyx4vH5mqe8Q.woff2",
+          "bytes": 8340,
+          "sha256": "09ac3481e5f781b45c55aecf63d9fb9532ca40789a7b4525e18e5b0fb17904e5"
+        },
+        {
+          "file": "urbanist/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/urbanist/v18/L0xjDF02iFML4hGCyOCpRdycFsGxSrqDyx4vEZmq.woff2",
+          "bytes": 11984,
+          "sha256": "526bab743f8aeba2df182767150d7a354bf57b885f6ff2eab184cd27264b90aa"
+        }
+      ],
+      "license": {
+        "file": "urbanist/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/urbanist/OFL.txt",
+        "bytes": 4385,
+        "sha256": "ee1221b1c2d08920e5f9ca764eb228dafa5c8090df9cf665373c2287b9cb8f49"
+      },
+      "css": "/* Urbanist: latin-ext */\n@font-face {\n  font-family: 'Urbanist';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/urbanist/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Urbanist: latin */\n@font-face {\n  font-family: 'Urbanist';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/urbanist/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "lexend",
+      "name": "Lexend",
+      "family": "Lexend",
+      "files": [
+        {
+          "file": "lexend/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/lexend/v26/wlptgwvFAVdoq2_F94zlCfv0bz1WCzsWzLlnepKu.woff2",
+          "bytes": 13144,
+          "sha256": "b7289189cf6efefd520224a63a24bc02054f8566f33e39ce9d1a448ccd8a40a4"
+        },
+        {
+          "file": "lexend/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/lexend/v26/wlptgwvFAVdoq2_F94zlCfv0bz1WCzsWzLdneg.woff2",
+          "bytes": 14476,
+          "sha256": "0601e0a909219a542cdd581e3f8f1ff8fb208978cbc9bca1c90df02fd8062bb1"
+        }
+      ],
+      "license": {
+        "file": "lexend/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lexend/OFL.txt",
+        "bytes": 4436,
+        "sha256": "5da8505887d0fa7fe963445fd58852707fda34adfeb65af25c99d152bab285bd"
+      },
+      "css": "/* Lexend: latin-ext */\n@font-face {\n  font-family: 'Lexend';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lexend/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Lexend: latin */\n@font-face {\n  font-family: 'Lexend';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lexend/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "plus-jakarta-sans",
+      "name": "Plus Jakarta Sans",
+      "family": "Plus Jakarta Sans",
+      "files": [
+        {
+          "file": "plus-jakarta-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79Qx_VIKg.woff2",
+          "bytes": 10592,
+          "sha256": "65b5680bf2ba9c6c42af74ddd2e8aadde93af7c523454ebb3d4e32fdba3f94db"
+        },
+        {
+          "file": "plus-jakarta-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79TR_V.woff2",
+          "bytes": 11816,
+          "sha256": "221a4135d06a4b33abbd535e9a0da4e565d19545ddd9267c4e678a916d54d9b6"
+        }
+      ],
+      "license": {
+        "file": "plus-jakarta-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/plusjakartasans/OFL.txt",
+        "bytes": 4402,
+        "sha256": "995c7199cab65954f545996326755daee7b63cc6b42b06c13da1f9502ab08a99"
+      },
+      "css": "/* Plus Jakarta Sans: latin-ext */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/plus-jakarta-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Plus Jakarta Sans: latin */\n@font-face {\n  font-family: 'Plus Jakarta Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/plus-jakarta-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "figtree",
+      "name": "Figtree",
+      "family": "Figtree",
+      "files": [
+        {
+          "file": "figtree/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_d_QG5XyEAk4A.woff2",
+          "bytes": 6188,
+          "sha256": "3f58126100ed4da09c54adcfb8fa9f642be69101d1e18dc4c0a5489ee9b904c5"
+        },
+        {
+          "file": "figtree/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/figtree/v9/_Xmz-HUzqDCFdgfMsYiV_F7wfS-Bs_d_QG5ZyEA.woff2",
+          "bytes": 11384,
+          "sha256": "8f98dd642986f1fa39c45b89665a57372897c235b36028e0e4a136e43dc5f8ab"
+        }
+      ],
+      "license": {
+        "file": "figtree/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/figtree/OFL.txt",
+        "bytes": 4388,
+        "sha256": "140d37233e7f3ce7313798befa9600893bcceaf41a55fa0fa5ad52f7f657a268"
+      },
+      "css": "/* Figtree: latin-ext */\n@font-face {\n  font-family: 'Figtree';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/figtree/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Figtree: latin */\n@font-face {\n  font-family: 'Figtree';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/figtree/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "red-hat-display",
+      "name": "Red Hat Display",
+      "family": "Red Hat Display",
+      "files": [
+        {
+          "file": "red-hat-display/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIf7wUr0m80wwYf0QCXZzYzUoTK8RZQvRd-D1NYbmyWQkEz-Eec.woff2",
+          "bytes": 6604,
+          "sha256": "08ee8f706c8a6db20d5cad26c992a970519504525881e16e9faadab3bac53c09"
+        },
+        {
+          "file": "red-hat-display/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/redhatdisplay/v21/8vIf7wUr0m80wwYf0QCXZzYzUoTK8RZQvRd-D1NYbmyWQk8z-A.woff2",
+          "bytes": 14032,
+          "sha256": "131f293be2bb64d87a5ea2a90dadb934df94d976071e220dd685f2a036e5cf90"
+        }
+      ],
+      "license": {
+        "file": "red-hat-display/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/redhatdisplay/OFL.txt",
+        "bytes": 4394,
+        "sha256": "435fbfb7e66988b2a06686a4cb966faec733f35d8fe100a1601573c27f3e0bb8"
+      },
+      "css": "/* Red Hat Display: latin-ext */\n@font-face {\n  font-family: 'Red Hat Display';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/red-hat-display/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Red Hat Display: latin */\n@font-face {\n  font-family: 'Red Hat Display';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/red-hat-display/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "red-hat-text",
+      "name": "Red Hat Text",
+      "family": "Red Hat Text",
+      "files": [
+        {
+          "file": "red-hat-text/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/redhattext/v19/RrQCbohi_ic6B3yVSzGBrMx6ZI_cy1A6Ok2ML7hwZr_QcLVF.woff2",
+          "bytes": 6628,
+          "sha256": "3bc003c1f3622a0226a99694a486d01f7618236c3e90e2aa8bd53575ebe4f6ec"
+        },
+        {
+          "file": "red-hat-text/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/redhattext/v19/RrQCbohi_ic6B3yVSzGBrMx6ZI_cy1A6Ok2ML7hwZrHQcA.woff2",
+          "bytes": 14480,
+          "sha256": "65129f71694b5b1ffcf50f1c9ab27fc5fe36b496f5e7c183a7ae7ca73876552c"
+        }
+      ],
+      "license": {
+        "file": "red-hat-text/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/redhattext/OFL.txt",
+        "bytes": 4394,
+        "sha256": "435fbfb7e66988b2a06686a4cb966faec733f35d8fe100a1601573c27f3e0bb8"
+      },
+      "css": "/* Red Hat Text: latin-ext */\n@font-face {\n  font-family: 'Red Hat Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/red-hat-text/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Red Hat Text: latin */\n@font-face {\n  font-family: 'Red Hat Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/red-hat-text/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "public-sans",
+      "name": "Public Sans",
+      "family": "Public Sans",
+      "files": [
+        {
+          "file": "public-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwGs572Xtc6ZYQws9YVwllKVG8qX1oyOymuFpmJygcob18.woff2",
+          "bytes": 10452,
+          "sha256": "812efcc8f7784063692076be1d14318767646847de8974a89d18074596141a54"
+        },
+        {
+          "file": "public-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/publicsans/v21/ijwGs572Xtc6ZYQws9YVwllKVG8qX1oyOymuFpmJxAco.woff2",
+          "bytes": 14632,
+          "sha256": "36274b5787b4f03b27e65ae971d6c808a96838ccd60c9dabaee154889b6bba82"
+        }
+      ],
+      "license": {
+        "file": "public-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/publicsans/OFL.txt",
+        "bytes": 4390,
+        "sha256": "157a9e77f7580246e97c769490e2e977ae94399f9d30f4556015c41fe8c28bac"
+      },
+      "css": "/* Public Sans: latin-ext */\n@font-face {\n  font-family: 'Public Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/public-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Public Sans: latin */\n@font-face {\n  font-family: 'Public Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/public-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "ibm-plex-sans",
+      "name": "IBM Plex Sans",
+      "family": "IBM Plex Sans",
+      "files": [
+        {
+          "file": "ibm-plex-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llDCag4poY.woff2",
+          "bytes": 15980,
+          "sha256": "c93d2a12aaa280f68b9ab7b726ff8dfedda67c99ef9abed047c1847a1cc6d583"
+        },
+        {
+          "file": "ibm-plex-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexsans/v23/zYXGKVElMYYaJe8bpLHnCwDKr932-G7dytD-Dmu1swZSAXcomDVmadSD6llDB6g4.woff2",
+          "bytes": 22588,
+          "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e"
+        }
+      ],
+      "license": {
+        "file": "ibm-plex-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsans/OFL.txt",
+        "bytes": 4456,
+        "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+      },
+      "css": "/* IBM Plex Sans: latin-ext */\n@font-face {\n  font-family: 'IBM Plex Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* IBM Plex Sans: latin */\n@font-face {\n  font-family: 'IBM Plex Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "ibm-plex-serif",
+      "name": "IBM Plex Serif",
+      "family": "IBM Plex Serif",
+      "files": [
+        {
+          "file": "ibm-plex-serif/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUR2zcLig.woff2",
+          "bytes": 15476,
+          "sha256": "8b4077bd28d36819590924090252e811d4d0b2c78cb4bf1e4abe46d7428a2781"
+        },
+        {
+          "file": "ibm-plex-serif/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexserif/v20/jizDREVNn1dOx-zrZ2X3pZvkTiUf2zc.woff2",
+          "bytes": 19580,
+          "sha256": "cb2c5eee2c0a43ff30d2365407c7bc8b20e3bd90720a4a64102ba0b328022a02"
+        }
+      ],
+      "license": {
+        "file": "ibm-plex-serif/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexserif/OFL.txt",
+        "bytes": 4456,
+        "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+      },
+      "css": "/* IBM Plex Serif: latin-ext */\n@font-face {\n  font-family: 'IBM Plex Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-serif/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* IBM Plex Serif: latin */\n@font-face {\n  font-family: 'IBM Plex Serif';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-serif/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "ibm-plex-mono",
+      "name": "IBM Plex Mono",
+      "family": "IBM Plex Mono",
+      "files": [
+        {
+          "file": "ibm-plex-mono/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1iEq129k.woff2",
+          "bytes": 13348,
+          "sha256": "6bc0f226a5b7884a8170e3f62c63d7675609d4631bdc5931b5cdab81821f00eb"
+        },
+        {
+          "file": "ibm-plex-mono/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexmono/v20/-F63fjptAgt5VM-kVkqdyU8n1i8q1w.woff2",
+          "bytes": 14708,
+          "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+        }
+      ],
+      "license": {
+        "file": "ibm-plex-mono/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexmono/OFL.txt",
+        "bytes": 4456,
+        "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+      },
+      "css": "/* IBM Plex Mono: latin-ext */\n@font-face {\n  font-family: 'IBM Plex Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-mono/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* IBM Plex Mono: latin */\n@font-face {\n  font-family: 'IBM Plex Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-mono/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "roboto-mono",
+      "name": "Roboto Mono",
+      "family": "Roboto Mono",
+      "files": [
+        {
+          "file": "roboto-mono/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/robotomono/v31/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_SuW4Ep0.woff2",
+          "bytes": 9592,
+          "sha256": "3d1e72bf2f7f579e5680e87a492bf14f156c01d09da741d5bb657f2841787157"
+        },
+        {
+          "file": "roboto-mono/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/robotomono/v31/L0xuDF4xlVMF-BfR8bXMIhJHg45mwgGEFl0_3vq_ROW4.woff2",
+          "bytes": 12680,
+          "sha256": "e03013e0baa5690a803c188da2214d920c3245b25ad78421ecc8ae86cd842ae9"
+        }
+      ],
+      "license": {
+        "file": "roboto-mono/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/robotomono/OFL.txt",
+        "bytes": 4395,
+        "sha256": "50ab8dd54680d3473f649c9db86fece88434d097c7834475c1c72d2f8c429215"
+      },
+      "css": "/* Roboto Mono: latin-ext */\n@font-face {\n  font-family: 'Roboto Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/roboto-mono/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Roboto Mono: latin */\n@font-face {\n  font-family: 'Roboto Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/roboto-mono/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "source-code-pro",
+      "name": "Source Code Pro",
+      "family": "Source Code Pro",
+      "files": [
+        {
+          "file": "source-code-pro/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/sourcecodepro/v32/HI_diYsKILxRpg3hIP6sJ7fM7PqPMcMnZFqUwX28DMyQtMdrTEUc.woff2",
+          "bytes": 17748,
+          "sha256": "1d42025d5d98f073bf0baba96fd5edb020ac8c9ed4d98b550f22ad80267ecaa3"
+        },
+        {
+          "file": "source-code-pro/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/sourcecodepro/v32/HI_diYsKILxRpg3hIP6sJ7fM7PqPMcMnZFqUwX28DMyQtMlrTA.woff2",
+          "bytes": 11656,
+          "sha256": "75aa8cacfd459d58d7c093f3ff0ab8745cc878dfc93c5d4cda052791aeace878"
+        }
+      ],
+      "license": {
+        "file": "source-code-pro/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sourcecodepro/OFL.txt",
+        "bytes": 4622,
+        "sha256": "cb30d3086a8b3ce0b9e3690bf48d6620402b61160bc658076f95180ccd9e9dae"
+      },
+      "css": "/* Source Code Pro: latin-ext */\n@font-face {\n  font-family: 'Source Code Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-code-pro/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Source Code Pro: latin */\n@font-face {\n  font-family: 'Source Code Pro';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/source-code-pro/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "jetbrains-mono",
+      "name": "JetBrains Mono",
+      "family": "JetBrains Mono",
+      "files": [
+        {
+          "file": "jetbrains-mono/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxTNFOVgaY.woff2",
+          "bytes": 7336,
+          "sha256": "505dfba8ecbe77e82765f36d317ed7ef4ac42719dc5f4ae68d1c483fd22d0d14"
+        },
+        {
+          "file": "jetbrains-mono/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/jetbrainsmono/v24/tDbY2o-flEEny0FZhsfKu5WU4zr3E_BX0PnT8RD8yKxTOlOV.woff2",
+          "bytes": 21168,
+          "sha256": "14425ba9c695763c1547f48a206b7aa60350a33ae23de09f0407877f3fcd89eb"
+        }
+      ],
+      "license": {
+        "file": "jetbrains-mono/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/jetbrainsmono/OFL.txt",
+        "bytes": 4399,
+        "sha256": "b2fe5e8987594e9ffd1d2ca52a2f5d73eb8335243893c5d6254b5ad69269591d"
+      },
+      "css": "/* JetBrains Mono: latin-ext */\n@font-face {\n  font-family: 'JetBrains Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/jetbrains-mono/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* JetBrains Mono: latin */\n@font-face {\n  font-family: 'JetBrains Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/jetbrains-mono/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "fira-code",
+      "name": "Fira Code",
+      "family": "Fira Code",
+      "files": [
+        {
+          "file": "fira-code/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_D1sJV77Nv7g.woff2",
+          "bytes": 7860,
+          "sha256": "587dcb11badf47fb0abd0415c12ca57da9ff365f665cede22d6523f1cfd6cc61"
+        },
+        {
+          "file": "fira-code/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/firacode/v27/uU9eCBsR6Z2vfE9aq3bL0fxyUs4tcw4W_D1sJVD7Ng.woff2",
+          "bytes": 23312,
+          "sha256": "6dc9da171ccea71d525379ee1cbf51d143e31acac330a251bb71b3d6060e687c"
+        }
+      ],
+      "license": {
+        "file": "fira-code/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/firacode/OFL.txt",
+        "bytes": 4391,
+        "sha256": "926041dac670e6922505e35ac1661a4e8d20f1ffeabbbcb5edb5544370702369"
+      },
+      "css": "/* Fira Code: latin-ext */\n@font-face {\n  font-family: 'Fira Code';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fira-code/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Fira Code: latin */\n@font-face {\n  font-family: 'Fira Code';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fira-code/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "fira-sans",
+      "name": "Fira Sans",
+      "family": "Fira Sans",
+      "files": [
+        {
+          "file": "fira-sans/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5VvmYjLeTY.woff2",
+          "bytes": 46400,
+          "sha256": "ed4d0b738d93612b44310bf3f2993d2ce220da28f064c2cdda37b2fcbc23662c"
+        },
+        {
+          "file": "fira-sans/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/firasans/v18/va9E4kDNxMZdWfMOD5Vvl4jL.woff2",
+          "bytes": 23872,
+          "sha256": "3e38d8c01fe97529fbf0a086bf958d724b723ca7fc8be77b4ba5745f6259b6ca"
+        }
+      ],
+      "license": {
+        "file": "fira-sans/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/firasans/OFL.txt",
+        "bytes": 4370,
+        "sha256": "8f24842e9174beda18a556c2ae7d54f5dc444340c19a3a9ef77e23bca366adbd"
+      },
+      "css": "/* Fira Sans: latin-ext */\n@font-face {\n  font-family: 'Fira Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fira-sans/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Fira Sans: latin */\n@font-face {\n  font-family: 'Fira Sans';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/fira-sans/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "inconsolata",
+      "name": "Inconsolata",
+      "family": "Inconsolata",
+      "files": [
+        {
+          "file": "inconsolata/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/inconsolata/v37/QldgNThLqRwH-OJ1UHjlKENVzkWGVkL3GZQmAwLYxYWI2qfdm7Lpp4U8WRP2l2eY.woff2",
+          "bytes": 18232,
+          "sha256": "9650fe3e6dc3721080a25b2ae1edff2486bfd78fc03b2d36a909998d940e4e2b"
+        },
+        {
+          "file": "inconsolata/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/inconsolata/v37/QldgNThLqRwH-OJ1UHjlKENVzkWGVkL3GZQmAwLYxYWI2qfdm7Lpp4U8WR32lw.woff2",
+          "bytes": 17664,
+          "sha256": "9d5a0480d2bd3e43b124bf8f36782c8fc079f9f8b023c672bff67e9ceffc236b"
+        }
+      ],
+      "license": {
+        "file": "inconsolata/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/inconsolata/OFL.txt",
+        "bytes": 4350,
+        "sha256": "29bd0cfd0fb2a45f9b057c834a057724bae1f63b525a8ac83d3e7525706d9f80"
+      },
+      "css": "/* Inconsolata: latin-ext */\n@font-face {\n  font-family: 'Inconsolata';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/inconsolata/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Inconsolata: latin */\n@font-face {\n  font-family: 'Inconsolata';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/inconsolata/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "space-mono",
+      "name": "Space Mono",
+      "family": "Space Mono",
+      "files": [
+        {
+          "file": "space-mono/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYE98RWq7.woff2",
+          "bytes": 15832,
+          "sha256": "44ad50c760fa8f5b62da3d489edb40adebabaf97988b9b0adbbc3f0be859050a"
+        },
+        {
+          "file": "space-mono/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/spacemono/v17/i7dPIFZifjKcF5UAWdDRYEF8RQ.woff2",
+          "bytes": 16520,
+          "sha256": "fb4a81a2d0a893e5c38c394a7e716a1cef0b24610a0af49c96f6d529bd66bf2b"
+        }
+      ],
+      "license": {
+        "file": "space-mono/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/spacemono/OFL.txt",
+        "bytes": 4392,
+        "sha256": "8e4ee42b2553e1e01504e61cb0d46d148cd8c9e5eacaa3622a7df2d4f2955b9f"
+      },
+      "css": "/* Space Mono: latin-ext */\n@font-face {\n  font-family: 'Space Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/space-mono/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Space Mono: latin */\n@font-face {\n  font-family: 'Space Mono';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/space-mono/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "cousine",
+      "name": "Cousine",
+      "family": "Cousine",
+      "files": [
+        {
+          "file": "cousine/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/cousine/v31/d6lIkaiiRdih4SpP_SovzAbt.woff2",
+          "bytes": 55092,
+          "sha256": "486dc7aa9c2ea713284d3e6a4c046e5ca47940ec24bfe213b7f7a8b0d3d98ec6"
+        },
+        {
+          "file": "cousine/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/cousine/v31/d6lIkaiiRdih4SpP_SQvzA.woff2",
+          "bytes": 15228,
+          "sha256": "fb542bb367b20289e71b682dc45d8f01de5b0a0658464db9053801f30e7c13a8"
+        }
+      ],
+      "license": {
+        "file": "cousine/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cousine/OFL.txt",
+        "bytes": 4387,
+        "sha256": "b81c4d4dc0a9f72c9155e78187316e016e2012a8102468804173dc61468b906d"
+      },
+      "css": "/* Cousine: latin-ext */\n@font-face {\n  font-family: 'Cousine';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cousine/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Cousine: latin */\n@font-face {\n  font-family: 'Cousine';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cousine/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "dancing-script",
+      "name": "Dancing Script",
+      "family": "Dancing Script",
+      "files": [
+        {
+          "file": "dancing-script/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3ROp8ltA.woff2",
+          "bytes": 13564,
+          "sha256": "f199ffcda75ec6da953ec8ed8477438f0b46236a052ee1e91a85a46001cc8810"
+        },
+        {
+          "file": "dancing-script/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSo3Sup8.woff2",
+          "bytes": 23816,
+          "sha256": "570e4265bbcb453353ce2fdf63d179332d8daa92691d567547b8a383f3b46c3b"
+        }
+      ],
+      "license": {
+        "file": "dancing-script/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/dancingscript/OFL.txt",
+        "bytes": 4443,
+        "sha256": "6f090277c00af96651ce6dbcc38ff1591047a3bffef486e80b6a32e8276a8201"
+      },
+      "css": "/* Dancing Script: latin-ext */\n@font-face {\n  font-family: 'Dancing Script';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/dancing-script/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Dancing Script: latin */\n@font-face {\n  font-family: 'Dancing Script';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/dancing-script/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "pacifico",
+      "name": "Pacifico",
+      "family": "Pacifico",
+      "files": [
+        {
+          "file": "pacifico/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6J6MmTpA.woff2",
+          "bytes": 31080,
+          "sha256": "0e2fe23a0a87bf572e6463b29ea7782e1898d87d6399698ad9fb40b676e13758"
+        },
+        {
+          "file": "pacifico/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/pacifico/v23/FwZY7-Qmy14u9lezJ-6H6Mk.woff2",
+          "bytes": 32280,
+          "sha256": "99ec044ad9040a708e38f90ebd5984ca03fc46afeee26d5c77c4769c66ed89e2"
+        }
+      ],
+      "license": {
+        "file": "pacifico/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/pacifico/OFL.txt",
+        "bytes": 4389,
+        "sha256": "a47e5daeda73568969395c656823102678f2eefb0d7d7ecb47aac4cc17e42204"
+      },
+      "css": "/* Pacifico: latin-ext */\n@font-face {\n  font-family: 'Pacifico';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/pacifico/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Pacifico: latin */\n@font-face {\n  font-family: 'Pacifico';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/pacifico/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "caveat",
+      "name": "Caveat",
+      "family": "Caveat",
+      "files": [
+        {
+          "file": "caveat/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9eIupYSxP.woff2",
+          "bytes": 18600,
+          "sha256": "b887f256176087e22d2374d634ba7d1e9def523bc02babe2eca3efa25b32ecd7"
+        },
+        {
+          "file": "caveat/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/caveat/v23/WnznHAc5bAfYB2QRah7pcpNvOx-pjfJ9eIWpYQ.woff2",
+          "bytes": 48836,
+          "sha256": "d0b7b931b8980049327e8f8f9ac264617c8200b8422d62e886473d3d9527bad3"
+        }
+      ],
+      "license": {
+        "file": "caveat/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/caveat/OFL.txt",
+        "bytes": 4385,
+        "sha256": "1f9d81d094273d82f3898a1ee8b598a717d050ecbf5ff7bede105b704880157b"
+      },
+      "css": "/* Caveat: latin-ext */\n@font-face {\n  font-family: 'Caveat';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/caveat/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Caveat: latin */\n@font-face {\n  font-family: 'Caveat';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/caveat/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "kalam",
+      "name": "Kalam",
+      "family": "Kalam",
+      "files": [
+        {
+          "file": "kalam/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthfOCfzsw.woff2",
+          "bytes": 12140,
+          "sha256": "1099e56781c48f97dc66c8df2039a640ded07742acd4c6f2c9dc6350c3e3f324"
+        },
+        {
+          "file": "kalam/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/kalam/v18/YA9dr0Wd4kDdMthROCc.woff2",
+          "bytes": 22336,
+          "sha256": "954410601a823f37e219f7930b7446f86afa15621326a7078d56fb9c910135cb"
+        }
+      ],
+      "license": {
+        "file": "kalam/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/kalam/OFL.txt",
+        "bytes": 4373,
+        "sha256": "f62ef357d3a1c3d27edd35a6e1ba350e8a8d13499797964eeadefbf0b3b15d1f"
+      },
+      "css": "/* Kalam: latin-ext */\n@font-face {\n  font-family: 'Kalam';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/kalam/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Kalam: latin */\n@font-face {\n  font-family: 'Kalam';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/kalam/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "patrick-hand",
+      "name": "Patrick Hand",
+      "family": "Patrick Hand",
+      "files": [
+        {
+          "file": "patrick-hand/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYe8UMLLq7s.woff2",
+          "bytes": 20112,
+          "sha256": "c16846bad9501534b8402172c18f87e927146c4e63af2942f1fa8ad8ba7e6e70"
+        },
+        {
+          "file": "patrick-hand/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/patrickhand/v25/LDI1apSQOAYtSuYWp8ZhfYe8XsLL.woff2",
+          "bytes": 23944,
+          "sha256": "ac5bc9033b2572bf84d39f7150c1634e37ed16e8dbee632d6d0bceac0bbf0199"
+        }
+      ],
+      "license": {
+        "file": "patrick-hand/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/patrickhand/OFL.txt",
+        "bytes": 4376,
+        "sha256": "377f4f9c19e935228552478eb68cc2ed82910988a60ba60e2ac73b09f32d02d1"
+      },
+      "css": "/* Patrick Hand: latin-ext */\n@font-face {\n  font-family: 'Patrick Hand';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/patrick-hand/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Patrick Hand: latin */\n@font-face {\n  font-family: 'Patrick Hand';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/patrick-hand/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "shadows-into-light",
+      "name": "Shadows Into Light",
+      "family": "Shadows Into Light",
+      "files": [
+        {
+          "file": "shadows-into-light/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/shadowsintolight/v22/UqyNK9UOIntux_czAvDQx_ZcHqZXBNQze8D59zQ.woff2",
+          "bytes": 9388,
+          "sha256": "592d879c8e58cdc44b7f9c484d45ba5d238ce6c80d650fb51243b2362b546ed4"
+        },
+        {
+          "file": "shadows-into-light/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/shadowsintolight/v22/UqyNK9UOIntux_czAvDQx_ZcHqZXBNQzdcD5.woff2",
+          "bytes": 16296,
+          "sha256": "2498c027559c4ae9a920e18e30031193148983e7ea195416d62c5d0ea2eaa3ac"
+        }
+      ],
+      "license": {
+        "file": "shadows-into-light/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/shadowsintolight/OFL.txt",
+        "bytes": 4362,
+        "sha256": "0e441ae9f18ad0c294cc5b6ae3974c2db1614cab220598578b1b58c4cc334485"
+      },
+      "css": "/* Shadows Into Light: latin-ext */\n@font-face {\n  font-family: 'Shadows Into Light';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/shadows-into-light/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Shadows Into Light: latin */\n@font-face {\n  font-family: 'Shadows Into Light';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/shadows-into-light/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "indie-flower",
+      "name": "Indie Flower",
+      "family": "Indie Flower",
+      "files": [
+        {
+          "file": "indie-flower/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/indieflower/v24/m8JVjfNVeKWVnh3QMuKkFcZVZ0uH5dI.woff2",
+          "bytes": 10756,
+          "sha256": "ab1ec4abc358f8394b8680740354c7c4f02648bb83593f9be87010f32d71058a"
+        },
+        {
+          "file": "indie-flower/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/indieflower/v24/m8JVjfNVeKWVnh3QMuKkFcZVaUuH.woff2",
+          "bytes": 19508,
+          "sha256": "cb57752edc96294323252e8d84fa25f975943b2ef3e87b2c984b15ca935d7657"
+        }
+      ],
+      "license": {
+        "file": "indie-flower/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/indieflower/OFL.txt",
+        "bytes": 4366,
+        "sha256": "d9cdb075679d15a99bab2a8541b9c4fdc71347502111fbe9affd1d462219d96b"
+      },
+      "css": "/* Indie Flower: latin-ext */\n@font-face {\n  font-family: 'Indie Flower';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/indie-flower/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Indie Flower: latin */\n@font-face {\n  font-family: 'Indie Flower';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/indie-flower/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "permanent-marker",
+      "name": "Permanent Marker",
+      "family": "Permanent Marker",
+      "files": [
+        {
+          "file": "permanent-marker/latin-0.woff2",
+          "url": "https://fonts.gstatic.com/s/permanentmarker/v16/Fh4uPib9Iyv2ucM6pGQMWimMp004La2Cfw.woff2",
+          "bytes": 29564,
+          "sha256": "4884fec2c73aa52a2461073c1b87d1ceb80f400520391b43f97ca7d3c39eeb24"
+        }
+      ],
+      "license": {
+        "file": "permanent-marker/LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/apache/permanentmarker/LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "css": "/* Permanent Marker: latin */\n@font-face {\n  font-family: 'Permanent Marker';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/permanent-marker/latin-0.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "satisfy",
+      "name": "Satisfy",
+      "family": "Satisfy",
+      "files": [
+        {
+          "file": "satisfy/latin-0.woff2",
+          "url": "https://fonts.gstatic.com/s/satisfy/v22/rP2Hp2yn6lkG50LoCZOIHQ.woff2",
+          "bytes": 22724,
+          "sha256": "efed75fb59ebfac3006c1a815cef791a300d1a4f7e75b0bf0654fa4f6884098e"
+        }
+      ],
+      "license": {
+        "file": "satisfy/LICENSE.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/apache/satisfy/LICENSE.txt",
+        "bytes": 11358,
+        "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "css": "/* Satisfy: latin */\n@font-face {\n  font-family: 'Satisfy';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/satisfy/latin-0.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "sacramento",
+      "name": "Sacramento",
+      "family": "Sacramento",
+      "files": [
+        {
+          "file": "sacramento/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/sacramento/v17/buEzpo6gcdjy0EiZMBUG4CMf_exL.woff2",
+          "bytes": 14352,
+          "sha256": "3b06ffc2dd2edc31fd3f8e301c92a91557c9d8846594486507c5f31b05cf781e"
+        },
+        {
+          "file": "sacramento/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/sacramento/v17/buEzpo6gcdjy0EiZMBUG4C0f_Q.woff2",
+          "bytes": 23708,
+          "sha256": "2fcd867d2812578d001b0eca921848e24de91d01986f26e038be374ec7c5cfd2"
+        }
+      ],
+      "license": {
+        "file": "sacramento/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/sacramento/OFL.txt",
+        "bytes": 4431,
+        "sha256": "2e2cb5a98da665f2ab82a9fd01fb18c2337f845761b0c163f690ed65f3b94677"
+      },
+      "css": "/* Sacramento: latin-ext */\n@font-face {\n  font-family: 'Sacramento';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/sacramento/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Sacramento: latin */\n@font-face {\n  font-family: 'Sacramento';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/sacramento/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "great-vibes",
+      "name": "Great Vibes",
+      "family": "Great Vibes",
+      "files": [
+        {
+          "file": "great-vibes/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN9XLiaQ6DQ.woff2",
+          "bytes": 66480,
+          "sha256": "b63469c752efac950ef0497a345e3823d70211b70f60d61887066a87bc3b62f3"
+        },
+        {
+          "file": "great-vibes/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/greatvibes/v21/RWmMoKWR9v4ksMfaWd_JN9XFiaQ.woff2",
+          "bytes": 42800,
+          "sha256": "c59dc73d29daf142ef2431f455d21464172374aa750d793a79d608735db2d856"
+        }
+      ],
+      "license": {
+        "file": "great-vibes/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/greatvibes/OFL.txt",
+        "bytes": 4399,
+        "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49"
+      },
+      "css": "/* Great Vibes: latin-ext */\n@font-face {\n  font-family: 'Great Vibes';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/great-vibes/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Great Vibes: latin */\n@font-face {\n  font-family: 'Great Vibes';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/great-vibes/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "amatic-sc",
+      "name": "Amatic SC",
+      "family": "Amatic SC",
+      "files": [
+        {
+          "file": "amatic-sc/latin-ext-0.woff2",
+          "url": "https://fonts.gstatic.com/s/amaticsc/v28/TUZyzwprpvBS1izr_vOEBOSfQZQ.woff2",
+          "bytes": 25068,
+          "sha256": "4ca7885bff93f7348c682bb0f81c954ef881620b1ea79d0edc16c32d56a7d0d9"
+        },
+        {
+          "file": "amatic-sc/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/amaticsc/v28/TUZyzwprpvBS1izr_vOECuSf.woff2",
+          "bytes": 28268,
+          "sha256": "9ee1dd0b37fcea476e4142696cb034a466ad84101dff157b5dde311a02c8c35b"
+        }
+      ],
+      "license": {
+        "file": "amatic-sc/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/amaticsc/OFL.txt",
+        "bytes": 4390,
+        "sha256": "301f77908df2b00141b4dcea50cc1a586c3afcee78843bd811088e8263623f9d"
+      },
+      "css": "/* Amatic SC: latin-ext */\n@font-face {\n  font-family: 'Amatic SC';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/amatic-sc/latin-ext-0.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Amatic SC: latin */\n@font-face {\n  font-family: 'Amatic SC';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/amatic-sc/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "cairo",
+      "name": "Cairo",
+      "family": "Cairo",
+      "files": [
+        {
+          "file": "cairo/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-a1biLD-H.woff2",
+          "bytes": 13292,
+          "sha256": "1b36945f5f6a3d1fed3783999b887d0c56cfd66a41a04212a28aa79abbdff0e1"
+        },
+        {
+          "file": "cairo/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-a13iLD-H.woff2",
+          "bytes": 7336,
+          "sha256": "85cb4cd0cf1c316837d152384ccced0a2449bb4333bf0c29f6db0649c141cb9a"
+        },
+        {
+          "file": "cairo/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/cairo/v31/SLXgc1nY6HkvangtZmpQdkhzfH5lkSs2SgRjCAGMQ1z0hOA-a1PiLA.woff2",
+          "bytes": 15016,
+          "sha256": "1e12ba8a71e04bed2e7d75c3bb3f147b8650888a6a4ccd56c12931601ec3afe6"
+        }
+      ],
+      "license": {
+        "file": "cairo/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/cairo/OFL.txt",
+        "bytes": 4473,
+        "sha256": "a4554e1799d42e1405924b61eb0e0722ae1623b1f1f07f995348f96c496362a9"
+      },
+      "css": "/* Cairo: arabic */\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cairo/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Cairo: latin-ext */\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cairo/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Cairo: latin */\n@font-face {\n  font-family: 'Cairo';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/cairo/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "tajawal",
+      "name": "Tajawal",
+      "family": "Tajawal",
+      "files": [
+        {
+          "file": "tajawal/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzSBC45I.woff2",
+          "bytes": 8932,
+          "sha256": "6c9081fd00db08800850fa7d214593aa94992be5159e97557aa60197252cb95a"
+        },
+        {
+          "file": "tajawal/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/tajawal/v12/Iura6YBj_oCad4k1nzGBCw.woff2",
+          "bytes": 10256,
+          "sha256": "b081f7bf790678b56a2c0502651d6873cbabc09e78fe40655df15f918b1e369b"
+        }
+      ],
+      "license": {
+        "file": "tajawal/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/tajawal/OFL.txt",
+        "bytes": 4464,
+        "sha256": "9b584984f9db0ee30347391a76eff9c0a6b03dc450c3c6afe3757a2cb3a4db87"
+      },
+      "css": "/* Tajawal: arabic */\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/tajawal/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Tajawal: latin */\n@font-face {\n  font-family: 'Tajawal';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/tajawal/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "amiri",
+      "name": "Amiri",
+      "family": "Amiri",
+      "files": [
+        {
+          "file": "amiri/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUrtLMA7w.woff2",
+          "bytes": 108560,
+          "sha256": "9abf8a10b4a2f27b698740522c9beec9ded7728aeef0738ac0d6e175bf6249d7"
+        },
+        {
+          "file": "amiri/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUgtLMA7w.woff2",
+          "bytes": 10444,
+          "sha256": "199be132b6fbb2fef143b30bae2eb04c63268758d29c03ff057b52cbee91636e"
+        },
+        {
+          "file": "amiri/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/amiri/v30/J7aRnpd8CGxBHpUutLM.woff2",
+          "bytes": 19544,
+          "sha256": "d600850a2b0f3d862559d0bb040bca877e0f75cf9ee71a893bbd5089a224e3cd"
+        }
+      ],
+      "license": {
+        "file": "amiri/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/amiri/OFL.txt",
+        "bytes": 4389,
+        "sha256": "72de68e5954f4fdd24702292ef5a32f003ca960ec9330dc86e5eefb5dffb9b22"
+      },
+      "css": "/* Amiri: arabic */\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/amiri/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Amiri: latin-ext */\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/amiri/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Amiri: latin */\n@font-face {\n  font-family: 'Amiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/amiri/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "noto-naskh-arabic",
+      "name": "Noto Naskh Arabic",
+      "family": "Noto Naskh Arabic",
+      "files": [
+        {
+          "file": "noto-naskh-arabic/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwvc5Urqcyx_M.woff2",
+          "bytes": 52668,
+          "sha256": "9cc2d2e90f7b51904468558b4ed529de8a8206497c8edb5e33122bd077e0158c"
+        },
+        {
+          "file": "noto-naskh-arabic/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwvc5Upacyx_M.woff2",
+          "bytes": 6456,
+          "sha256": "38bb7eedd5cd8d03638cbddfedb2962e04f7fed0b95f9860a5a2e9daf8f672e9"
+        },
+        {
+          "file": "noto-naskh-arabic/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/notonaskharabic/v44/RrQ5bpV-9Dd1b1OAGA6M9PkyDuVBePeKNaxcsss0Y7bwvc5Uq6cy.woff2",
+          "bytes": 11500,
+          "sha256": "ec2056faaad2aef6250c32bd0295f9917f719769e4e6d070edcf101bf64a53bb"
+        }
+      ],
+      "license": {
+        "file": "noto-naskh-arabic/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notonaskharabic/OFL.txt",
+        "bytes": 4382,
+        "sha256": "a7a5a25eb188bf1cd96982030d53e23c33485c69b1044a562254226857ee13af"
+      },
+      "css": "/* Noto Naskh Arabic: arabic */\n@font-face {\n  font-family: 'Noto Naskh Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/noto-naskh-arabic/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Noto Naskh Arabic: latin-ext */\n@font-face {\n  font-family: 'Noto Naskh Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/noto-naskh-arabic/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Noto Naskh Arabic: latin */\n@font-face {\n  font-family: 'Noto Naskh Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/noto-naskh-arabic/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "noto-sans-arabic",
+      "name": "Noto Sans Arabic",
+      "family": "Noto Sans Arabic",
+      "files": [
+        {
+          "file": "noto-sans-arabic/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyfuXqAJQI.woff2",
+          "bytes": 48840,
+          "sha256": "4e2ca0745c908761dc5c5db951662873887c59366fa1a5693ad22c0864abf1bd"
+        },
+        {
+          "file": "noto-sans-arabic/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyfsnqAJQI.woff2",
+          "bytes": 6528,
+          "sha256": "6957180cd07de446ce5828b65cf949e9e4ad8b05456332331b63af2088d8f110"
+        },
+        {
+          "file": "noto-sans-arabic/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/notosansarabic/v33/nwpxtLGrOAZMl5nJ_wfgRg3DrWFZWsnVBJ_sS6tlqHHFlhQ5l3sQWIHPqzCfyGyfvHqA.woff2",
+          "bytes": 10748,
+          "sha256": "290bdad021425e6ba6263c27d38652403f9b1a9ee74f5bbd2c62905b13f71b8c"
+        }
+      ],
+      "license": {
+        "file": "noto-sans-arabic/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/notosansarabic/OFL.txt",
+        "bytes": 4382,
+        "sha256": "07fc70bfeb985cc1a87a8587d0a0c80bab11c86c9dc3fd95b6f0cb332f983e96"
+      },
+      "css": "/* Noto Sans Arabic: arabic */\n@font-face {\n  font-family: 'Noto Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-sans-arabic/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Noto Sans Arabic: latin-ext */\n@font-face {\n  font-family: 'Noto Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-sans-arabic/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Noto Sans Arabic: latin */\n@font-face {\n  font-family: 'Noto Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-stretch: 100%;\n  font-display: swap;\n  src: url(/fonts/noto-sans-arabic/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "ibm-plex-sans-arabic",
+      "name": "IBM Plex Sans Arabic",
+      "family": "IBM Plex Sans Arabic",
+      "files": [
+        {
+          "file": "ibm-plex-sans-arabic/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys43PWrfQ.woff2",
+          "bytes": 42848,
+          "sha256": "6010e7fd0dce5d527583951750728cbe3c895efbd16aa0f809ab8c824878c9d8"
+        },
+        {
+          "file": "ibm-plex-sans-arabic/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ysz3PWrfQ.woff2",
+          "bytes": 6656,
+          "sha256": "1935fa1a3326fcd48e20abe864bb30ace43fe58bd572f354c24271ea66208e04"
+        },
+        {
+          "file": "ibm-plex-sans-arabic/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/ibmplexsansarabic/v15/Qw3CZRtWPQCuHme67tEYUIx3Kh0PHR9N6Ys93PU.woff2",
+          "bytes": 19164,
+          "sha256": "9ed8dcb02e6c7246de4c120295fafa39a7bb73085f4951a4524a07dc911069f2"
+        }
+      ],
+      "license": {
+        "file": "ibm-plex-sans-arabic/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/ibmplexsansarabic/OFL.txt",
+        "bytes": 4456,
+        "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da"
+      },
+      "css": "/* IBM Plex Sans Arabic: arabic */\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-sans-arabic/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* IBM Plex Sans Arabic: latin-ext */\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-sans-arabic/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* IBM Plex Sans Arabic: latin */\n@font-face {\n  font-family: 'IBM Plex Sans Arabic';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/ibm-plex-sans-arabic/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "almarai",
+      "name": "Almarai",
+      "family": "Almarai",
+      "files": [
+        {
+          "file": "almarai/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/almarai/v19/tsstApxBaigK_hnnQ1iFo0C3.woff2",
+          "bytes": 31672,
+          "sha256": "530903c9168cfc13d3ef363b71c042d5c887476c4454a91223309465ae89c87f"
+        },
+        {
+          "file": "almarai/latin-1.woff2",
+          "url": "https://fonts.gstatic.com/s/almarai/v19/tsstApxBaigK_hnnQ12Fow.woff2",
+          "bytes": 17468,
+          "sha256": "6f289856f002502ea9cc6aa85c2fd509f8aa6c3a17b5adf08f2ccc148cfeea4f"
+        }
+      ],
+      "license": {
+        "file": "almarai/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/almarai/OFL.txt",
+        "bytes": 4391,
+        "sha256": "142e053c374dd465a92bd7378116b517e344dbc662361308130fc2566db30c2a"
+      },
+      "css": "/* Almarai: arabic */\n@font-face {\n  font-family: 'Almarai';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/almarai/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Almarai: latin */\n@font-face {\n  font-family: 'Almarai';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/almarai/latin-1.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "changa",
+      "name": "Changa",
+      "family": "Changa",
+      "files": [
+        {
+          "file": "changa/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ62xcjLj9ytf.woff2",
+          "bytes": 10900,
+          "sha256": "94f8d19e8934652b575b1382b521b053b686a68dcd31b0ec0e84dd60c0f5d38c"
+        },
+        {
+          "file": "changa/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ62xcjnj9ytf.woff2",
+          "bytes": 6736,
+          "sha256": "c43694a2ce0a16b197ec0323a9765430462d17527c4a8276f8ea4cee26eed989"
+        },
+        {
+          "file": "changa/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/changa/v29/2-c79JNi2YuVOUcOarRPgnNGooxCZ62xcjfj9w.woff2",
+          "bytes": 10012,
+          "sha256": "7f0ba165df2963164dcb3afcc6b731d5dc0030262f04bbd825c1bf036f9067b9"
+        }
+      ],
+      "license": {
+        "file": "changa/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/changa/OFL.txt",
+        "bytes": 4388,
+        "sha256": "6b12c8d417bb766fa017d1161c7ca050392817a7eecbf3110fc2a8616564b956"
+      },
+      "css": "/* Changa: arabic */\n@font-face {\n  font-family: 'Changa';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/changa/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Changa: latin-ext */\n@font-face {\n  font-family: 'Changa';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/changa/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Changa: latin */\n@font-face {\n  font-family: 'Changa';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/changa/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "el-messiri",
+      "name": "El Messiri",
+      "family": "El Messiri",
+      "files": [
+        {
+          "file": "el-messiri/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuXwe55ijDz-oQ.woff2",
+          "bytes": 12016,
+          "sha256": "1132f86f15bd538d7072e4ae4db3a64fe036ad05d6780d9d78b588f127b23d5f"
+        },
+        {
+          "file": "el-messiri/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuXwe55pjDz-oQ.woff2",
+          "bytes": 1988,
+          "sha256": "4e55a5c9fbe21eabc9d0b131be9a73e62d5207f69a21e1f4c6fb001b58e9acfe"
+        },
+        {
+          "file": "el-messiri/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/elmessiri/v25/K2FhfZBRmr9vQ1pHEey6GIGo8_pv3myYjuXwe55njDw.woff2",
+          "bytes": 13680,
+          "sha256": "cc0f2239cf4f4492915b5c7258c5df12fac5721797803962ffd4ea8e3b369ce5"
+        }
+      ],
+      "license": {
+        "file": "el-messiri/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/elmessiri/OFL.txt",
+        "bytes": 4390,
+        "sha256": "b69113722df50071b68ea377ad261919f08fd0dd6672f68b8868445586a30770"
+      },
+      "css": "/* El Messiri: arabic */\n@font-face {\n  font-family: 'El Messiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/el-messiri/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* El Messiri: latin-ext */\n@font-face {\n  font-family: 'El Messiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/el-messiri/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* El Messiri: latin */\n@font-face {\n  font-family: 'El Messiri';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/el-messiri/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "lateef",
+      "name": "Lateef",
+      "family": "Lateef",
+      "files": [
+        {
+          "file": "lateef/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/lateef/v35/hESw6XVnNCxEvkb8pB2FVo8.woff2",
+          "bytes": 62020,
+          "sha256": "37556c8b09bc29040b8d373958b7390822f6fd2dfa69f03fd6f9b60f09df35fd"
+        },
+        {
+          "file": "lateef/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/lateef/v35/hESw6XVnNCxEvkb8rx2FVo8.woff2",
+          "bytes": 1828,
+          "sha256": "ed6d44ca1c48d0e9e9a9cfe3074b5b04e7ec73332a626ca6e50b97bac3015990"
+        },
+        {
+          "file": "lateef/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/lateef/v35/hESw6XVnNCxEvkb8oR2F.woff2",
+          "bytes": 12860,
+          "sha256": "2a4752592455dbc9a30ad5f407bde4fda4e9c0daa0e62c3bca2a68a86277475f"
+        }
+      ],
+      "license": {
+        "file": "lateef/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/lateef/OFL.txt",
+        "bytes": 4603,
+        "sha256": "63fbda065921d34b9421154fbdeba09075efa2405a5bcb32fbbcfd0aeea892c9"
+      },
+      "css": "/* Lateef: arabic */\n@font-face {\n  font-family: 'Lateef';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lateef/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Lateef: latin-ext */\n@font-face {\n  font-family: 'Lateef';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lateef/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Lateef: latin */\n@font-face {\n  font-family: 'Lateef';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/lateef/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "scheherazade-new",
+      "name": "Scheherazade New",
+      "family": "Scheherazade New",
+      "files": [
+        {
+          "file": "scheherazade-new/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwFmO24p.woff2",
+          "bytes": 79368,
+          "sha256": "667b988ea3f67429917d481657ee0b0eec5370e74cad85366833a6cdbc0a9139"
+        },
+        {
+          "file": "scheherazade-new/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwpmO24p.woff2",
+          "bytes": 2184,
+          "sha256": "71988b5e01d5de359f64eb05bedb9b0c20e4b8fb46bcd78644c6c14385c66383"
+        },
+        {
+          "file": "scheherazade-new/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/scheherazadenew/v21/4UaZrFhTvxVnHDvUkUiHg8jprP4DOwRmOw.woff2",
+          "bytes": 13884,
+          "sha256": "24e1e2226a8d454c13b4f585030e6ab869247f0aadac69ecaeccab4a4c83bd88"
+        }
+      ],
+      "license": {
+        "file": "scheherazade-new/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/scheherazadenew/OFL.txt",
+        "bytes": 4495,
+        "sha256": "5b9fd21ce2377fc542debebd9edfe1c48f2d3525e78a2a8abdba4a0ec3280163"
+      },
+      "css": "/* Scheherazade New: arabic */\n@font-face {\n  font-family: 'Scheherazade New';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/scheherazade-new/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Scheherazade New: latin-ext */\n@font-face {\n  font-family: 'Scheherazade New';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/scheherazade-new/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Scheherazade New: latin */\n@font-face {\n  font-family: 'Scheherazade New';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/scheherazade-new/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    },
+    {
+      "id": "markazi-text",
+      "name": "Markazi Text",
+      "family": "Markazi Text",
+      "files": [
+        {
+          "file": "markazi-text/arabic-0.woff2",
+          "url": "https://fonts.gstatic.com/s/markazitext/v28/sykh-ydym6AtQaiEtX7yhqb_rV1k_81ZVYYZtfSQf4EvBNkm.woff2",
+          "bytes": 23060,
+          "sha256": "a1d8b43e8881c46c704f6201d02ae426a7368c238f82e482a968b31f8ba14597"
+        },
+        {
+          "file": "markazi-text/latin-ext-1.woff2",
+          "url": "https://fonts.gstatic.com/s/markazitext/v28/sykh-ydym6AtQaiEtX7yhqb_rV1k_81ZVYYZtfSQf4ovBNkm.woff2",
+          "bytes": 15060,
+          "sha256": "06441f88e46dfd6aaec9f293a9f219963b4c4dc284ef47280e3f2b176a889653"
+        },
+        {
+          "file": "markazi-text/latin-2.woff2",
+          "url": "https://fonts.gstatic.com/s/markazitext/v28/sykh-ydym6AtQaiEtX7yhqb_rV1k_81ZVYYZtfSQf4QvBA.woff2",
+          "bytes": 15536,
+          "sha256": "cb933e858221eed9d340d944f284c220781221dcae62732ce7d2ce22c08cb340"
+        }
+      ],
+      "license": {
+        "file": "markazi-text/OFL.txt",
+        "url": "https://raw.githubusercontent.com/google/fonts/main/ofl/markazitext/OFL.txt",
+        "bytes": 4485,
+        "sha256": "6e7f259edf178c70b2ee36acfcc934b76d1cd56bb58d2c8f2ab8b5dded8bd430"
+      },
+      "css": "/* Markazi Text: arabic */\n@font-face {\n  font-family: 'Markazi Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/markazi-text/arabic-0.woff2) format('woff2');\n  unicode-range: U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC, U+102E0-102FB, U+10E60-10E7E, U+10EC2-10EC7, U+10EC9-10EEE, U+10EF0-10EFF, U+1EE00-1EE03, U+1EE05-1EE1F, U+1EE21-1EE22, U+1EE24, U+1EE27, U+1EE29-1EE32, U+1EE34-1EE37, U+1EE39, U+1EE3B, U+1EE42, U+1EE47, U+1EE49, U+1EE4B, U+1EE4D-1EE4F, U+1EE51-1EE52, U+1EE54, U+1EE57, U+1EE59, U+1EE5B, U+1EE5D, U+1EE5F, U+1EE61-1EE62, U+1EE64, U+1EE67-1EE6A, U+1EE6C-1EE72, U+1EE74-1EE77, U+1EE79-1EE7C, U+1EE7E, U+1EE80-1EE89, U+1EE8B-1EE9B, U+1EEA1-1EEA3, U+1EEA5-1EEA9, U+1EEAB-1EEBB, U+1EEF0-1EEF1;\n}\n\n/* Markazi Text: latin-ext */\n@font-face {\n  font-family: 'Markazi Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/markazi-text/latin-ext-1.woff2) format('woff2');\n  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;\n}\n\n/* Markazi Text: latin */\n@font-face {\n  font-family: 'Markazi Text';\n  font-style: normal;\n  font-weight: 400;\n  font-display: swap;\n  src: url(/fonts/markazi-text/latin-2.woff2) format('woff2');\n  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;\n}"
+    }
+  ]
+}

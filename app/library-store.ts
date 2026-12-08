@@ -1,0 +1,6 @@
+import type {Board} from './model';
+let opening:Promise<IDBDatabase>|undefined;
+function database(){return opening??=new Promise((resolve,reject)=>{const r=indexedDB.open('local-brain-library',1);r.onupgradeneeded=()=>r.result.createObjectStore('workspaces');r.onsuccess=()=>{r.result.onversionchange=()=>{r.result.close();opening=undefined;};resolve(r.result);};r.onerror=()=>{opening=undefined;reject(new Error('Workspace storage unavailable.'));};});}
+export type LibrarySnapshot={boards:Board[];pending:string[];savedAt?:number};
+export async function readLibrary(key:string):Promise<LibrarySnapshot|undefined>{const db=await database();return new Promise((resolve,reject)=>{const r=db.transaction('workspaces').objectStore('workspaces').get(key);r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(r.error);});}
+export async function writeLibrary(key:string,data:LibrarySnapshot){const db=await database();await new Promise<void>((resolve,reject)=>{const t=db.transaction('workspaces','readwrite');t.objectStore('workspaces').put(data,key);t.oncomplete=()=>resolve();t.onerror=()=>reject(new Error('Device storage is full. Export a backup before freeing space.'));t.onabort=()=>reject(new Error('Workspace save interrupted.'));});}

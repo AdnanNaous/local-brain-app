@@ -1,0 +1,20 @@
+const fs=require('node:fs'),vm=require('node:vm'),assert=require('node:assert/strict'),{createRequire}=require('node:module');
+const project=require('node:path').resolve(__dirname,'..'),appRequire=createRequire(project+'/package.json'),primary=createRequire(process.env.CODEX_PRIMARY_RUNTIME_NODE_MODULES+'/docx/package.json'),ts=appRequire('typescript'),sharp=primary('sharp');
+const output=process.env.BOARDER_EXPORT_QA_DIR||require('node:path').join(require('node:os').tmpdir(),'boarder-export-qa');fs.mkdirSync(output,{recursive:true});
+let captures=[];
+const document={createElement(name){if(name==='a')return {click(){captures.push(fetch(this.href).then(r=>r.arrayBuffer()).then(b=>fs.writeFileSync(output+'/'+this.download,Buffer.from(b))));}};if(name==='canvas')return {width:0,height:0,getContext(){return {drawImage:(image)=>{this.svg=image.svg;}};},toBlob(cb){sharp(Buffer.from(this.svg)).resize(this.width,this.height,{fit:'fill'}).png().toBuffer().then(b=>cb(new Blob([b],{type:'image/png'}))).catch(e=>{console.error(e);cb(null);});}};throw new Error(name);}};
+class Image{set src(url){fetch(url).then(r=>r.text()).then(svg=>{this.svg=svg;this.onload();}).catch(e=>this.onerror(e));}}
+function load(file,imports={}){const exports={};vm.runInNewContext(ts.transpileModule(fs.readFileSync(project+'/'+file,'utf8'),{compilerOptions:{module:ts.ModuleKind.CommonJS,target:ts.ScriptTarget.ES2022,jsx:ts.JsxEmit.ReactJSX}}).outputText,{exports,require:n=>imports[n]??appRequire(n),crypto:globalThis.crypto,Blob,URL,Response,TextEncoder,Uint8Array,ArrayBuffer,Uint8ClampedArray,setTimeout,console,document,Image});return exports;}
+(async()=>{
+ const model=load('app/model.ts'),math=load('app/math-engine.ts'),layout=load('app/math-layout.ts'),word=load('app/export-docx.ts',{'docx':primary('docx')});
+ const png=await sharp({create:{width:400,height:200,channels:3,background:'#597da3'}}).png().toBuffer();
+ const out=load('app/export.ts',{'./model':model,'./math-layout':layout,'./math-engine':math,'./export-docx':word,'./image-store':{imageBlob:async()=>new Blob([png],{type:'image/png'}),blobData:async(blob)=>'data:image/png;base64,'+Buffer.from(await blob.arrayBuffer()).toString('base64')}});
+ const seed=model.exampleBoard(),base=seed.items[0],imageId=crypto.randomUUID();const board={...seed,title:'Board export verification',height:4400,theme:'paper',items:[{...base,text:'Board export verification',x:90,y:90,size:40},{...seed.items[2],x:90,y:310,w:500,h:190,size:16},{...base,id:crypto.randomUUID(),type:'math',text:'T(n)=O(n \\log n)',x:90,y:700,w:520,h:180,size:36,language:'LaTeX'},{...base,id:crypto.randomUUID(),type:'image',imageId,text:'Example image',x:90,y:1100,w:400,h:200},{...seed.items[4],points:[[90,210],[650,210]]},{...base,id:crypto.randomUUID(),x:90,y:2630,text:'Last idea on the next page',w:1000,size:32}]};
+ for(const format of ['png720','pdf','docx']){captures=[];await out.exportBoard(board,format,'alice');await Promise.all(captures);console.log('Exported',format);}
+ const short={...board,items:[board.items[0]]};captures=[];await out.exportBoard(short,'png4k','alice');await Promise.all(captures);
+ const metadata=await sharp(output+'/Board export verification.png').metadata();assert.equal(metadata.width,3840);assert.equal(metadata.height,2160);
+ const fflate=appRequire('fflate'),zip=fflate.unzipSync(fs.readFileSync(output+'/Board export verification.png-pages.zip'));assert.equal(Object.keys(zip).length,4);for(const data of Object.values(zip)){const m=await sharp(data).metadata();assert.equal(m.width,1280);assert.equal(m.height,720);}
+ const doc=fflate.unzipSync(fs.readFileSync(output+'/Board export verification.docx'));assert(doc['word/document.xml']);assert.equal(Object.keys(doc).filter(n=>n.startsWith('word/media/')&&n.endsWith('.png')).length,2);
+ const pdf=fs.readFileSync(output+'/Board export verification.pdf').toString('latin1');assert(pdf.startsWith('%PDF-'));assert.equal((pdf.match(/\/Type \/Page\b/g)||[]).length,2);
+ console.log('PASS: real 3840×2160 PNG, four complete 1280×720 PNG pages, two-page downloadable PDF, two-page Word export with embedded images.');
+})();

@@ -1,0 +1,4 @@
+import {shapePath,isSymbol,type ShapeName} from './shapes';
+export default function ShapeSurface({shape,fill,outline,width}:{shape:ShapeName;fill:string;outline:string;width:number}){
+ return <svg className="shape-surface" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{isSymbol(shape)?<><rect x="2" y="2" width="96" height="96" rx="10" fill={fill} stroke={outline} strokeWidth={width} vectorEffect="non-scaling-stroke"/><svg x="12" y="8" width="76" height="64" viewBox="0 0 24 24" preserveAspectRatio="xMidYMid meet"><path d={shapePath(shape)} fill="none" stroke={outline} strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/></svg></>:<><path d={shapePath(shape)} fill={fill} stroke={outline} strokeWidth={width} vectorEffect="non-scaling-stroke" strokeLinejoin="round"/>{shape==='sticky'&&<path d="M80 98V80H98" fill="#00000010" stroke="none"/>}</>}</svg>;
+}
