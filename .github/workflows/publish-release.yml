@@ -1,6 +1,12 @@
 name: Publish Local Brain releases
 
 on:
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: Successful Native builds run ID from main
+        required: true
+        type: string
   workflow_run:
     workflows: [Native builds]
     types: [completed]
@@ -17,15 +23,28 @@ concurrency:
 jobs:
   publish:
     if: >
-      github.event.workflow_run.conclusion == 'success' &&
+      github.event_name == 'workflow_dispatch' ||
+      (github.event.workflow_run.conclusion == 'success' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_repository.full_name == github.repository &&
-      github.event.workflow_run.head_branch == 'main'
+      github.event.workflow_run.head_branch == 'main')
     runs-on: ubuntu-latest
     steps:
+      - name: Verify source build
+        id: source
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          RUN_ID: ${{ inputs.source_run_id || github.event.workflow_run.id }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN_ID" =~ ^[0-9]+$ ]]
+          sha="$(gh api "repos/$GH_REPO/actions/runs/$RUN_ID" --jq 'select(.name == "Native builds" and .conclusion == "success" and .event == "push" and .head_branch == "main" and .head_repository.full_name == .repository.full_name) | .head_sha')"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          printf 'sha=%s\nrun_id=%s\n' "$sha" "$RUN_ID" >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@v5
         with:
-          ref: ${{ github.event.workflow_run.head_sha }}
+          ref: ${{ steps.source.outputs.sha }}
           persist-credentials: false
       - name: Check whether this version is already published
         id: release
@@ -44,7 +63,7 @@ jobs:
       - uses: actions/download-artifact@v5
         if: steps.release.outputs.publish == 'true'
         with:
-          run-id: ${{ github.event.workflow_run.id }}
+          run-id: ${{ steps.source.outputs.run_id }}
           github-token: ${{ github.token }}
           path: packages
       - name: Publish the verified builds together
@@ -52,18 +71,26 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
           RELEASE_TAG: ${{ steps.release.outputs.tag }}
-          SOURCE_COMMIT: ${{ github.event.workflow_run.head_sha }}
+          SOURCE_COMMIT: ${{ steps.source.outputs.sha }}
         run: |
           set -euo pipefail
           mkdir release-files
-          mv packages/Windows-x64/*.exe release-files/Local-Brain-Windows-x64.exe
-          mv packages/macOS-Apple-Silicon/*.dmg release-files/Local-Brain-macOS-Apple-Silicon.dmg
-          mv packages/macOS-Intel/*.dmg release-files/Local-Brain-macOS-Intel.dmg
-          apk="$(find packages/Android-test-APK -type f -name '*.apk' -print -quit)"
-          test -n "$apk"
-          mv "$apk" release-files/Local-Brain-Android-test.apk
-          mv packages/iOS-simulator/*.zip release-files/Local-Brain-iOS-Simulator.zip
-          mv packages/Local-Brain-Web/*.tar.gz release-files/Local-Brain-Web.tar.gz
+          stage() {
+            local source="$1" pattern="$2" destination="$3"
+            local -a matches=()
+            mapfile -d '' -t matches < <(find "packages/$source" -type f -name "$pattern" -print0)
+            if [[ "${#matches[@]}" -ne 1 ]]; then
+              printf 'Expected one %s in %s; found %s\n' "$pattern" "$source" "${#matches[@]}" >&2
+              return 1
+            fi
+            mv -- "${matches[0]}" "release-files/$destination"
+          }
+          stage Windows-x64 '*.exe' Local-Brain-Windows-x64.exe
+          stage macOS-Apple-Silicon '*.dmg' Local-Brain-macOS-Apple-Silicon.dmg
+          stage macOS-Intel '*.dmg' Local-Brain-macOS-Intel.dmg
+          stage Android-test-APK '*.apk' Local-Brain-Android-test.apk
+          stage iOS-simulator '*.zip' Local-Brain-iOS-Simulator.zip
+          stage Local-Brain-Web '*.tar.gz' Local-Brain-Web.tar.gz
           gh release create "$RELEASE_TAG" --target "$SOURCE_COMMIT" --prerelease \
             --title "Local Brain $RELEASE_TAG" \
             --notes 'Website: https://localbrain.adnannaous.chatgpt.site. Android is a debug APK. iOS is built for Xcode Simulator.' \
