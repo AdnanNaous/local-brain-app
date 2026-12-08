@@ -21,8 +21,86 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
 .app .blank-hint, .app .extend-board { display: none; }
 .app .side-navigation {
   width: calc(var(--rail) + var(--safe-left));
-  padding: max(4px, var(--safe-top)) 4px max(4px, var(--safe-bottom)) calc(4px + var(--safe-left));
-  background: var(--paper);
+  padding: max(4px, var(--safe-top)) 3px max(4px, var(--safe-bottom)) calc(3px + var(--safe-left));
+  --rail-surface: #fafafa;
+  --rail-highlight: #fff;
+  --rail-outline: #d8d8d8;
+  --rail-shadow: 4px 0 18px #00000014, 1px 0 3px #00000012;
+  --rail-icon-shadow: 0 1px 2px #0003;
+  align-items: stretch;
+  gap: 3px;
+  overflow-x: hidden;
+  overflow-y: auto;
+  scrollbar-width: none;
+  background: var(--rail-surface);
+  border-right-color: var(--rail-outline);
+  box-shadow: var(--rail-shadow);
+}
+.app.theme-black .side-navigation {
+  --rail-surface: #161616;
+  --rail-highlight: #242424;
+  --rail-outline: #383838;
+  --rail-shadow: 4px 0 20px #000b, 1px 0 2px #ffffff18;
+  --rail-icon-shadow: 0 1px 2px #000c;
+}
+.app .side-navigation :is(.rail-primary, nav, footer, .rail-history) {
+  width: 100%;
+  min-width: 0;
+  flex: 0 0 auto;
+  overflow: visible;
+}
+.app .side-navigation .rail-primary,
+.app .side-navigation nav,
+.app .side-navigation footer { gap: 2px; }
+.app .side-navigation .rail-history {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 2px;
+}
+.app .side-navigation button {
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 2px;
+  border-radius: 7px !important;
+}
+.app .side-navigation button > span {
+  max-width: 100%;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.app .side-navigation button > svg {
+  flex: none;
+  filter: drop-shadow(var(--rail-icon-shadow));
+}
+.app .side-navigation button[aria-pressed="true"] {
+  box-shadow: inset 0 1px 0 #ffffff2b, 0 2px 4px #0002;
+}
+.app .side-navigation button:focus-visible:not(:disabled):not([aria-pressed="true"]) {
+  background: var(--rail-highlight);
+}
+@media (hover: hover) and (pointer: fine) {
+  .app .side-navigation button:hover:not(:disabled):not([aria-pressed="true"]) {
+    background: var(--rail-highlight);
+    box-shadow: inset 0 0 0 1px var(--rail-outline), 0 2px 4px #0002;
+  }
+}
+@media (max-width: 560px), (pointer: coarse) {
+  .app .side-navigation .rail-history { grid-template-columns: minmax(0, 1fr); }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .app .side-navigation button > svg { transition: transform 150ms ease, filter 150ms ease; }
+  .app .side-navigation button:focus-visible:not(:disabled) > svg,
+  .app .side-navigation button[aria-pressed="true"] > svg { transform: translateY(-1px) scale(1.08); }
+  .app .side-navigation button:active:not(:disabled) > svg { transform: scale(.9); }
+}
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .app .side-navigation button:hover:not(:disabled):not(:active) > svg { transform: translateY(-2px) scale(1.11); }
 }
 .app:not(.clean-view):not(.library-view) .workspace {
   margin-left: calc(var(--rail) + var(--safe-left)) !important;
@@ -108,9 +186,6 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
   .app .canvas-home .library-star, .app .canvas-home .library-delete { min-height: 44px; }
   .home-device { display: none; }
 }
-@media (max-height: 580px) {
-  .app .side-navigation { overflow-y: auto; scrollbar-width: none; }
-}
 @media (prefers-reduced-motion: reduce) {
   .app .workspace, .app .sheet { transition: none; }
 }
@@ -122,10 +197,6 @@ html:has(.app.theme-black), body:has(.app.theme-black) { background: #000; }
     width: calc(100% - var(--rail) - var(--safe-left) - max(24px, var(--safe-right))) !important;
   }
 }
-.app:not(.library-view) .rail-primary,
-.app:not(.library-view) .side-navigation nav,
-.app:not(.library-view) .side-navigation footer { flex-shrink: 0; }
-
 
 @media (max-width: 370px) {
   .home-bar-tools { gap: 2px; }
